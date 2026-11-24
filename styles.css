@@ -929,3 +929,35 @@ img { max-width: 100%; display: block; }
 
 /* ═══ ORGANIZATION NAMES IN EXPERIENCE & EDUCATION ═══ */
 .cv-org { color: var(--teal); font-weight: 600; }
+
+/* ═══ PUBLICATIONS SPLIT VIEW ═══ */
+#research .container { max-width: 1240px; }
+.pub-split {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.pub-side {
+  position: sticky; top: 76px;
+  max-height: calc(100vh - 96px); overflow-y: auto;
+  padding: 1rem; border-radius: var(--radius);
+  background: var(--orange-light); border: 1px solid #fde7c4;
+}
+.pub-side .pub-group-label { margin-bottom: 0.9rem; background: var(--surface); }
+.wp-card { padding: 1.1rem; margin-bottom: 0.75rem; border-left: 3px solid var(--orange); }
+.wp-card:last-child { margin-bottom: 0; }
+.wp-card .pub-title { font-size: 0.95rem; }
+.wp-card .pub-desc { font-size: 0.84rem; line-height: 1.65; }
+.wp-card .pub-methods { font-size: 0.78rem; margin-bottom: 0; }
+.pub-main .pub-tabs { margin-bottom: 1.25rem; }
+.pub-main .pub-row { grid-template-columns: 260px 1fr; gap: 1.4rem; }
+.pub-main .pub-row-full { grid-template-columns: 1fr; }
+
+@media (max-width: 960px) {
+  .pub-split { grid-template-columns: 1fr; }
+  .pub-side { position: static; max-height: none; }
+}
+@media (max-width: 860px) {
+  .pub-main .pub-row { grid-template-columns: 1fr; }
+}
