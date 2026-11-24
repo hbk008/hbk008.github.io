@@ -75,20 +75,22 @@
 
       <div class="hero-text">
         <p class="hero-bio">
-          I am an AI researcher working on <strong>embodied AI and the safety of physical AI
-          systems</strong>. At the Singapore University of Technology and Design (SUTD), I build
-          reinforcement learning agents (Soft Actor-Critic) that learn <strong>contact-rich control
-          of a simulated musculoskeletal arm in MuJoCo</strong>, driven by intrinsic,
-          information-theoretic rewards rather than hand-designed task rewards. The agents act
-          through a low-dimensional muscle-synergy action space and learn forward models of body and
-          environment dynamics from proprioceptive and tactile signals under partial observability.
+          I want to build <strong>trustworthy robots</strong>, starting from understanding what a
+          robot's model knows and whether we can check on it.
         </p>
         <p class="hero-bio">
-          As a <strong>Technical Alignment Research Accelerator (TARA) AI Safety Fellow</strong>, I am
-          working on <strong>physical AI safety</strong>: a mechanistic study of how robot foundation
-          models handle hazardous instructions, aimed at a lightweight runtime safety monitor. The
-          fellowship also runs me through the ARENA curriculum in mechanistic interpretability,
-          RL and RLHF, and LLM evaluations.
+          As a <strong>Technical Alignment Research Accelerator (TARA) AI Safety Fellow</strong>, I work
+          on <strong>physical AI safety</strong>. When a vision-language model is trained to output robot
+          actions, it often loses the ability to refuse hazardous instructions. I use mechanistic
+          interpretability to ask whether its knowledge of danger is erased, silenced, or rewired, and
+          whether a silenced signal can be read out as a <strong>calibrated runtime monitor</strong> that
+          stops the robot before it acts.
+        </p>
+        <p class="hero-bio">
+          At the Singapore University of Technology and Design (SUTD), I train
+          <strong>reinforcement learning agents</strong> (Soft Actor-Critic) to control a simulated
+          musculoskeletal arm in MuJoCo on contact-rich tasks, driven by intrinsic rewards and learned
+          forward models of body and environment dynamics.
         </p>
         <p class="hero-bio">
           My path here ran through motor neuroscience and brain-machine interfaces at Rutgers,
@@ -101,8 +103,8 @@
 
         <p class="hero-bio-label">Research interests</p>
         <ul class="focus-list">
+          <li><span class="tag tag-orange">Physical AI Safety</span> Safety knowledge in vision-language-action (VLA) models · probing and steering internal representations · calibrated runtime monitors · exploring how these signals connect to written safety rules</li>
           <li><span class="tag tag-teal">Embodied AI</span> Deep reinforcement learning · model-based RL and world models · intrinsic motivation and exploration · partial observability · robot learning and robot foundation models</li>
-          <li><span class="tag tag-orange">Physical AI Safety</span> How robot foundation models handle hazardous instructions · runtime safety monitoring · mechanistic interpretability (linear probing, activation patching, sparse autoencoders)</li>
           <li><span class="tag tag-blue">XAI &amp; Representation</span> Evaluating explanation faithfulness · vector-symbolic architectures for structured knowledge in transformers</li>
           <li><span class="tag tag-purple">AI in Healthcare</span> Predictive modelling on real-world clinical data · models that generalize across sites and populations · deploying ML into hospital workflows and EHR systems · responsible AI adoption and governance</li>
         </ul>
@@ -123,18 +125,34 @@
 
       <div class="pub-tabs">
         <button class="pub-tab active" data-tab="all">All</button>
-        <button class="pub-tab" data-tab="embodied">Embodied AI &amp; Robotics</button>
+        <button class="pub-tab" data-tab="embodied">Robotics &amp; Physical AI Safety</button>
         <button class="pub-tab" data-tab="xai">XAI &amp; Representation</button>
         <button class="pub-tab" data-tab="clinical">Clinical ML</button>
       </div>
 
       <div class="pub-groups">
 
-      <!-- Embodied AI & Robotics -->
-      <div class="pub-group" data-tab="embodied">
-        <h3 class="pub-group-label label-teal">Embodied AI · Robotics · Motor Neuroscience</h3>
+      <div class="pub-group">
+        <h3 class="pub-group-label label-orange">Working papers</h3>
 
-        <div class="pub-row pub-row-full reveal featured-pub">
+        <div data-tab="embodied" class="pub-row pub-row-full reveal featured-pub">
+          <div class="pub-content">
+            <p class="pub-venue"><span class="pub-journal">Working Paper</span> <span class="pub-meta-info">· TARA AI Safety Fellowship · targeting 2027 workshops</span></p>
+            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="wip-badge">In Progress</span></p>
+            <p class="pub-title">Knowing but Not Stopping: Probe-Grounded Runtime Monitors for Robot Foundation Models</p>
+            <p class="pub-desc">
+              When a vision-language model is post-trained into a vision-language-action (VLA) model,
+              it often stops refusing hazardous instructions. This project asks whether the model's
+              knowledge of danger is erased, silenced, or rewired, using safe/unsafe task twins in
+              simulation (same motion, different hazard). If the knowledge is still there, a calibrated
+              probe on the model's activations can serve as a runtime monitor that halts the robot
+              before it acts.
+            </p>
+            <p class="pub-methods"><strong>Methods:</strong> Linear probing · Refusal directions · Conformal prediction · LIBERO · π0.5 · MolmoAct2</p>
+          </div>
+        </div>
+
+        <div data-tab="embodied" class="pub-row pub-row-full reveal featured-pub">
           <div class="pub-content">
             <p class="pub-venue"><span class="pub-journal">Working Paper</span> <span class="pub-meta-info">· SUTD · 2026</span></p>
             <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="wip-badge">In Progress</span></p>
@@ -148,60 +166,24 @@
           </div>
         </div>
 
-        <div class="pub-row pub-row-full reveal featured-pub">
+        <div data-tab="clinical" class="pub-row pub-row-full reveal">
           <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Working Paper</span> <span class="pub-meta-info">· TARA AI Safety Fellowship · targeting 2027 workshops</span></p>
+            <p class="pub-venue"><span class="pub-journal">Working Paper</span> <span class="pub-meta-info">· SickKids Hospital, Toronto (volunteer collaboration)</span></p>
             <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="wip-badge">In Progress</span></p>
-            <p class="pub-title">How Robot Foundation Models Handle Hazardous Instructions: A Mechanistic Study</p>
+            <p class="pub-title">Classifying Cell States from Live-Cell Microscopy Time Series</p>
             <p class="pub-desc">
-              Physical AI safety: probing the internal representations of robot foundation models to
-              understand how they process hazardous instructions, aimed at a lightweight runtime
-              safety monitor.
+              BiLSTM classifier of cell states from live-cell microscopy time series, with the full
+              pipeline built and run on a national HPC cluster.
             </p>
-            <p class="pub-methods"><strong>Methods:</strong> Mechanistic interpretability · Robot foundation models · Runtime safety monitoring</p>
-          </div>
-        </div>
-
-        <div class="pub-row reveal featured-pub">
-          <div class="pub-figure">
-            <img src="assets/moco.jpg" alt="EEG neural connectivity pipeline" />
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">ACM MOCO 2020</span> · <a href="https://doi.org/10.1145/3401956.3404232" target="_blank">DOI ↗</a></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="first-author-badge">First Author</span> <span class="author-other">, Cole J., Torres E.B.</span></p>
-            <p class="pub-title">Neural Connectivity Evolution during Adaptive Learning with and without Proprioception</p>
-            <p class="pub-desc">
-              EEG brain-machine interface study in which participants learned cursor control with and
-              without proprioceptive feedback. Network analysis of EEG connectivity shows how cortical
-              communication reorganizes during learning when sensory feedback is impoverished.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> EEG · Brain-machine interface · Cross-coherence · Graph-theoretic connectivity</p>
-          </div>
-        </div>
-
-        <div class="pub-row reveal featured-pub">
-          <div class="pub-figure">
-            <img src="assets/ados.jpg" alt="Digitized ADOS biosensor figure" />
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Journal of Personalized Medicine</span> <span class="pub-meta-info">· 2020</span> · <a href="https://doi.org/10.3390/jpm10040159" target="_blank">DOI ↗</a></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="first-author-badge">First Author</span> <span class="author-other">, Rai R., Torres E.B.</span></p>
-            <p class="pub-title">Digitized ADOS: Social Interactions beyond the Limits of the Naked Eye</p>
-            <p class="pub-desc">
-              Wearable motion sensors during autism assessments (ADOS) capture sub-second movement
-              coupling between child and clinician that observers cannot see. Network analysis of this
-              coupling yields digital biomarkers of social coordination.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> Wearable inertial sensors · Cross-coherence · Network connectivity</p>
+            <p class="pub-methods"><strong>Methods:</strong> BiLSTM · Time-series deep learning · HPC</p>
           </div>
         </div>
       </div>
 
-      <!-- XAI & Representation -->
-      <div class="pub-group" data-tab="xai">
-        <h3 class="pub-group-label label-orange">Explainable AI · Vector-Symbolic Representation</h3>
+      <div class="pub-group">
+        <h3 class="pub-group-label label-teal">Published</h3>
 
-        <div class="pub-row reveal featured-pub">
+        <div data-tab="xai" class="pub-row reveal featured-pub">
           <div class="pub-figure">
             <img src="assets/xai.jpg" alt="Saliency map comparison grid for melanoma" />
           </div>
@@ -218,7 +200,7 @@
           </div>
         </div>
 
-        <div class="pub-row reveal">
+        <div data-tab="xai" class="pub-row reveal">
           <div class="pub-figure">
             <img src="assets/kdd.jpg" alt="HRR embedding visualization" />
           </div>
@@ -234,13 +216,8 @@
             <p class="pub-methods"><strong>Methods:</strong> Holographic reduced representations · SNOMED-CT · MIMIC-IV · Transformers</p>
           </div>
         </div>
-      </div>
 
-      <!-- Clinical ML -->
-      <div class="pub-group" data-tab="clinical">
-        <h3 class="pub-group-label label-purple">Clinical ML · AI in Healthcare</h3>
-
-        <div class="pub-row reveal">
+        <div data-tab="clinical" class="pub-row reveal">
           <div class="pub-figure">
             <img src="assets/meds.jpg" alt="Study pipeline: EMR and research cohorts feeding stacked-ensemble models with external validation" />
           </div>
@@ -256,7 +233,41 @@
           </div>
         </div>
 
-        <div class="pub-row pub-row-full reveal">
+        <div data-tab="embodied" class="pub-row reveal featured-pub">
+          <div class="pub-figure">
+            <img src="assets/moco.jpg" alt="EEG neural connectivity pipeline" />
+          </div>
+          <div class="pub-content">
+            <p class="pub-venue"><span class="pub-journal">ACM MOCO 2020</span> · <a href="https://doi.org/10.1145/3401956.3404232" target="_blank">DOI ↗</a></p>
+            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="first-author-badge">First Author</span> <span class="author-other">, Cole J., Torres E.B.</span></p>
+            <p class="pub-title">Neural Connectivity Evolution during Adaptive Learning with and without Proprioception</p>
+            <p class="pub-desc">
+              EEG brain-machine interface study in which participants learned cursor control with and
+              without proprioceptive feedback. Network analysis of EEG connectivity shows how cortical
+              communication reorganizes during learning when sensory feedback is impoverished.
+            </p>
+            <p class="pub-methods"><strong>Methods:</strong> EEG · Brain-machine interface · Cross-coherence · Graph-theoretic connectivity</p>
+          </div>
+        </div>
+
+        <div data-tab="embodied" class="pub-row reveal featured-pub">
+          <div class="pub-figure">
+            <img src="assets/ados.jpg" alt="Digitized ADOS biosensor figure" />
+          </div>
+          <div class="pub-content">
+            <p class="pub-venue"><span class="pub-journal">Journal of Personalized Medicine</span> <span class="pub-meta-info">· 2020</span> · <a href="https://doi.org/10.3390/jpm10040159" target="_blank">DOI ↗</a></p>
+            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="first-author-badge">First Author</span> <span class="author-other">, Rai R., Torres E.B.</span></p>
+            <p class="pub-title">Digitized ADOS: Social Interactions beyond the Limits of the Naked Eye</p>
+            <p class="pub-desc">
+              Wearable motion sensors during autism assessments (ADOS) capture sub-second movement
+              coupling between child and clinician that observers cannot see. Network analysis of this
+              coupling yields digital biomarkers of social coordination.
+            </p>
+            <p class="pub-methods"><strong>Methods:</strong> Wearable inertial sensors · Cross-coherence · Network connectivity</p>
+          </div>
+        </div>
+
+        <div data-tab="clinical" class="pub-row pub-row-full reveal">
           <div class="pub-content">
             <p class="pub-venue"><span class="pub-journal">Clinical Child and Family Psychology Review</span> <span class="pub-meta-info">· 2024</span> · <a href="https://link.springer.com/article/10.1007/s10567-023-00462-3" target="_blank">Springer ↗</a></p>
             <p class="pub-authors"><span class="author-other">Mahjoob M., Paul T., Carbone J., </span><span class="author-me">Bokadia H.</span> <span class="coauthor-badge">Co-Author</span><span class="author-other">, et al.</span></p>
@@ -264,7 +275,7 @@
           </div>
         </div>
 
-        <div class="pub-row pub-row-full reveal">
+        <div data-tab="clinical" class="pub-row pub-row-full reveal">
           <div class="pub-content">
             <p class="pub-venue"><span class="pub-journal">SSRN Preprint</span> <span class="pub-meta-info">· 2025</span> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5270022" target="_blank">SSRN ↗</a></p>
             <p class="pub-authors"><span class="author-other">Syed B., Vandewouw M.M., Cardy R.E., Carbone J., Niroomand K., </span><span class="author-me">Bokadia H.</span> <span class="coauthor-badge">Co-Author</span><span class="author-other">, et al.</span></p>
@@ -272,7 +283,7 @@
           </div>
         </div>
 
-        <div class="pub-row reveal">
+        <div data-tab="clinical" class="pub-row reveal">
           <div class="pub-figure">
             <img src="assets/zuhair.jpg" alt="Research poster on sociodemographic bias in adaptive functioning data" />
           </div>
@@ -284,19 +295,6 @@
               Mentored intern study on POND Network data (n=1,254) using gradient boosting to surface
               disparities in adaptive functioning scores across socioeconomic status, sex, and ethnicity.
             </p>
-          </div>
-        </div>
-
-        <div class="pub-row pub-row-full reveal">
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Working Paper</span> <span class="pub-meta-info">· SickKids Hospital, Toronto (volunteer collaboration)</span></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="wip-badge">In Progress</span></p>
-            <p class="pub-title">Classifying Cell States from Live-Cell Microscopy Time Series</p>
-            <p class="pub-desc">
-              BiLSTM classifier of cell states from live-cell microscopy time series, with the full
-              pipeline built and run on a national HPC cluster.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> BiLSTM · Time-series deep learning · HPC</p>
           </div>
         </div>
       </div>
@@ -344,7 +342,7 @@
             <li>
               <strong>AI Safety Fellow (part-time)</strong>
               <span class="cv-where"><span class="cv-org">TARA (Technical Alignment Research Accelerator), Singapore</span> &nbsp;·&nbsp; Sep–Dec 2026</span>
-              <span class="cv-note">Physical AI safety project on robot foundation models and hazardous instructions, toward a runtime safety monitor. ARENA curriculum: transformers, mechanistic interpretability, RL and RLHF, evaluations.</span>
+              <span class="cv-note">Physical AI safety: probing vision-language-action models to see whether they still know an instruction is hazardous, and turning that signal into a calibrated runtime monitor. ARENA curriculum: transformers, mechanistic interpretability, RL and RLHF, evaluations.</span>
             </li>
             <li>
               <strong>Data Scientist</strong>
@@ -420,7 +418,7 @@
           <h3 class="cv-heading">Technical Skills</h3>
           <ul class="skills-list">
             <li><span class="skills-cat">Embodied AI</span><span class="skills-val">Reinforcement learning (SAC, inverse RL), world models, MuJoCo simulation, contact-rich control, motion capture</span></li>
-            <li><span class="skills-cat">Interpretability &amp; Safety</span><span class="skills-val">Linear probing, activation patching, sparse autoencoders, evaluation of attribution methods, LLM evaluations</span></li>
+            <li><span class="skills-cat">Interpretability &amp; Safety</span><span class="skills-val">Linear probing, activation patching, refusal-direction analysis, sparse autoencoders, conformal prediction, evaluation of attribution methods</span></li>
             <li><span class="skills-cat">Representation &amp; LLMs</span><span class="skills-val">Vector-symbolic architectures, transformers, LoRA/QLoRA, RLHF, DPO, quantization, vLLM</span></li>
             <li><span class="skills-cat">Neurotechnology</span><span class="skills-val">EEG brain-machine interfaces, network connectivity analysis, wearable motion sensing</span></li>
             <li><span class="skills-cat">AI in Healthcare</span><span class="skills-val">EHR modelling, multi-cohort external validation, regulated deployment</span></li>
@@ -479,16 +477,21 @@
     const navLinks = document.querySelector('.nav-links');
     if (toggle) toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
 
-    // Publication tabs: plain show/hide filter by data-tab
+    // Publication tabs: show cards whose data-tab matches; hide a heading if its group is empty
     const tabs = document.querySelectorAll('#research .pub-tab');
-    const groups = document.querySelectorAll('#research .pub-group[data-tab]');
+    const cards = document.querySelectorAll('#research .pub-row[data-tab]');
+    const groups = document.querySelectorAll('#research .pub-group');
     tabs.forEach(tab => {
       tab.addEventListener('click', () => {
         tabs.forEach(t => t.classList.remove('active'));
         tab.classList.add('active');
         const selected = tab.dataset.tab;
+        cards.forEach(c => {
+          c.style.display = (selected === 'all' || c.dataset.tab === selected) ? '' : 'none';
+        });
         groups.forEach(g => {
-          g.style.display = (selected === 'all' || g.dataset.tab === selected) ? 'block' : 'none';
+          const any = [...g.querySelectorAll('.pub-row[data-tab]')].some(c => c.style.display !== 'none');
+          g.style.display = any ? '' : 'none';
         });
       });
     });
