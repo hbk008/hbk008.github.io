@@ -74,41 +74,81 @@
       </div>
 
       <div class="hero-text">
-        <p class="hero-bio">
+        <p class="hero-bio hero-lead">
           I want to build <strong>trustworthy robots</strong>, starting from understanding what a
           robot's model knows and whether we can check on it.
         </p>
         <p class="hero-bio">
-          As a <strong>Technical Alignment Research Accelerator (TARA) AI Safety Fellow</strong>, I work
-          on <strong>physical AI safety</strong>. When a vision-language model is trained to output robot
-          actions, it often loses the ability to refuse hazardous instructions. I use mechanistic
-          interpretability to ask whether its knowledge of danger is erased, silenced, or rewired, and
-          whether a silenced signal can be read out as a <strong>calibrated runtime monitor</strong> that
-          stops the robot before it acts.
-        </p>
-        <p class="hero-bio">
-          At the <strong>Singapore University of Technology and Design (SUTD)</strong>, I train
-          <strong>reinforcement learning agents</strong> (Soft Actor-Critic) to control a
-          <strong>simulated musculoskeletal arm in MuJoCo</strong> on <strong>contact-rich tasks</strong>,
-          driven by <strong>intrinsic rewards</strong> and <strong>learned forward models</strong> of body
-          and environment dynamics.
-        </p>
-        <p class="hero-bio">
-          My path here ran through motor neuroscience and brain-machine interfaces at Rutgers,
-          <strong>explainable AI under the DARPA XAI program</strong> (metrics for whether saliency
-          explanations are perceptually and semantically faithful), and neurosymbolic representation
-          learning at the University of Waterloo, where we encoded medical ontologies into transformers
-          with <strong>vector-symbolic architectures (VSA)</strong>. I then spent nearly three years
-          building and deploying clinical machine learning at Canadian hospitals.
+          Over eight years I have taken AI from research to working systems across
+          <strong>wearables, brain-machine interfaces, healthcare, and now robotics</strong>, working
+          with hospitals, startups, non-profits, and government-funded programs along the way.
         </p>
 
-        <p class="hero-bio-label">Research interests</p>
-        <ul class="focus-list">
-          <li><span class="tag tag-orange">Physical AI Safety</span> Safety knowledge in vision-language-action (VLA) models · probing and steering internal representations · calibrated runtime monitors · exploring how these signals connect to written safety rules</li>
-          <li><span class="tag tag-teal">Embodied AI</span> Deep reinforcement learning · model-based RL and world models · intrinsic motivation and exploration · partial observability · robot learning and robot foundation models</li>
-          <li><span class="tag tag-blue">XAI &amp; Representation</span> Evaluating explanation faithfulness · vector-symbolic architectures for structured knowledge in transformers</li>
-          <li><span class="tag tag-purple">AI in Healthcare</span> Predictive modelling on real-world clinical data · models that generalize across sites and populations · deploying ML into hospital workflows and EHR systems · responsible AI adoption and governance</li>
-        </ul>
+        <div class="exp-tabs" role="tablist">
+          <button class="pub-tab exp-tab active" role="tab" data-exp="safety">Physical AI Safety</button>
+          <button class="pub-tab exp-tab" role="tab" data-exp="embodied">Embodied AI</button>
+          <button class="pub-tab exp-tab" role="tab" data-exp="health">AI in Healthcare</button>
+          <button class="pub-tab exp-tab" role="tab" data-exp="neuro">Neurotech &amp; Wearables</button>
+        </div>
+
+        <div class="exp-panel active" data-exp="safety" role="tabpanel">
+          <p class="exp-meta"><span class="exp-org">TARA AI Safety Fellowship</span> · Singapore · 2026–now</p>
+          <p class="exp-text">
+            When a vision-language model is trained to output robot actions, it often loses the ability
+            to refuse hazardous instructions. I use <strong>mechanistic interpretability</strong> to ask
+            whether its knowledge of danger is erased, silenced, or rewired, and whether that signal can
+            become a <strong>calibrated runtime monitor</strong> that stops the robot before it acts.
+          </p>
+          <ul class="exp-points">
+            <li>Working paper: <em>Knowing but Not Stopping</em>, targeting 2027 workshops</li>
+            <li>Probing and refusal-direction analysis of robot foundation models (π0.5, MolmoAct2)</li>
+            <li>ARENA curriculum: mechanistic interpretability, RL and RLHF, evaluations</li>
+          </ul>
+        </div>
+
+        <div class="exp-panel" data-exp="embodied" role="tabpanel">
+          <p class="exp-meta"><span class="exp-org">Singapore University of Technology and Design (SUTD)</span> · Research Associate · 2026–now</p>
+          <p class="exp-text">
+            I train <strong>reinforcement learning agents</strong> (Soft Actor-Critic) to control a
+            <strong>simulated musculoskeletal arm in MuJoCo</strong> on contact-rich tasks, driven by
+            <strong>intrinsic rewards</strong> and <strong>learned forward models</strong> of body and
+            environment dynamics.
+          </p>
+          <ul class="exp-points">
+            <li>Learning from proprioceptive and tactile signals under partial observability</li>
+            <li>Low-dimensional muscle-synergy action space</li>
+            <li>Earlier phase: Bayesian inverse RL from human motion capture for real-time task adaptation</li>
+          </ul>
+        </div>
+
+        <div class="exp-panel" data-exp="health" role="tabpanel">
+          <p class="exp-meta"><span class="exp-org">Holland Bloorview · Waypoint · University of Waterloo · DARPA XAI (Rutgers) · SickKids</span> · 2020–2025</p>
+          <p class="exp-text">
+            I have built clinical AI end to end: from <strong>validated research models</strong> to
+            <strong>production deployment and hospital-wide AI strategy</strong>, working with clinical
+            leadership, non-profits, contract research organizations, and startups.
+          </p>
+          <ul class="exp-points">
+            <li><strong>Prediction:</strong> medication prediction for neurodivergent children, AUROC 0.75 to 0.87, externally validated (<em>Translational Psychiatry</em> 2026)</li>
+            <li><strong>Deployment and strategy:</strong> led AI strategy and governance for hospital-wide adoption; shipped models on Azure ML integrated with the EHR</li>
+            <li><strong>Trustworthy AI:</strong> saliency evaluation metrics under DARPA XAI (<em>Applied AI Letters</em>, first author); vector-symbolic encoding of medical ontologies (ACM KDD workshop)</li>
+            <li><strong>Partnerships:</strong> multi-site POND Network data with hospital and non-profit partners; generative models on health records with a Toronto health-tech startup</li>
+          </ul>
+        </div>
+
+        <div class="exp-panel" data-exp="neuro" role="tabpanel">
+          <p class="exp-meta"><span class="exp-org">Rutgers University · Mila, Quebec AI Institute</span> · 2018–2021</p>
+          <p class="exp-text">
+            I started in motor neuroscience, building <strong>EEG brain-machine interfaces</strong> and
+            turning <strong>wearable motion sensors into digital biomarkers</strong>, in a
+            commercialization partnership with an NJ-based tech startup.
+          </p>
+          <ul class="exp-points">
+            <li>EEG brain-machine interface study of learning without proprioception (ACM MOCO, first author)</li>
+            <li>Wearable-sensor biomarkers of social coordination in autism assessments (<em>J. Personalized Medicine</em>, first author)</li>
+            <li>Neural ODE models of large-scale brain dynamics at Mila</li>
+          </ul>
+        </div>
       </div>
 
     </div>
@@ -343,17 +383,17 @@
             <li>
               <strong>Data Scientist</strong>
               <span class="cv-where"><span class="cv-org">Waypoint Centre for Mental Health Care, Ontario</span> &nbsp;·&nbsp; May–Sep 2025</span>
-              <span class="cv-note">Led AI strategy and governance for hospital-wide adoption; deployed predictive models to production on Azure ML with EHR integration.</span>
+              <span class="cv-note">Led AI strategy and governance for hospital-wide adoption of AI in patient care and clinical decision-making. Took predictive models to production on Azure ML, integrated with the electronic health record and built to meet healthcare regulatory requirements, working with clinical leadership and care teams.</span>
             </li>
             <li>
               <strong>Research Engineer</strong>
               <span class="cv-where"><span class="cv-org">Holland Bloorview Kids Rehabilitation Hospital, Toronto</span> &nbsp;·&nbsp; Jan 2023–May 2025</span>
-              <span class="cv-note">Stacked ensembles predicting psychotropic prescribing for neurodivergent children (AUROC 0.75 to 0.87; Translational Psychiatry 2026); data infrastructure for the multi-site POND Network studies; mentored interns.</span>
+              <span class="cv-note">Built stacked-ensemble models predicting psychotropic prescribing for neurodivergent children (AUROC 0.75 to 0.87, externally validated; Translational Psychiatry 2026). Built the data infrastructure and SQL pipelines for the multi-site POND Network studies. Worked across clinical leadership, non-profits, contract research organizations, and startups to align research, data, and clinical needs. Mentored interns from problem framing to write-up.</span>
             </li>
             <li>
               <strong>Research Assistant II</strong>
               <span class="cv-where"><span class="cv-org">Medical AI Group, University of Waterloo</span> &nbsp;·&nbsp; May–Dec 2022</span>
-              <span class="cv-note">Encoded the SNOMED-CT ontology into transformer embeddings with vector-symbolic architectures; transformers on MIMIC-IV; generative models on FHIR data with a health-tech startup.</span>
+              <span class="cv-note">Encoded the SNOMED-CT ontology into transformer embeddings with vector-symbolic architectures (ACM KDD workshop); trained transformers on MIMIC-IV. Partnered with a Toronto-based health-tech startup, leading a project applying deep generative models to FHIR health data.</span>
             </li>
             <li>
               <strong>NeuroAI Intern (volunteer)</strong>
@@ -363,12 +403,12 @@
             <li>
               <strong>Research Coadjutant, DARPA XAI program</strong>
               <span class="cv-where"><span class="cv-org">Cognitive and Data Science Lab, Rutgers University, Newark</span> &nbsp;·&nbsp; Dec 2020–Jul 2021</span>
-              <span class="cv-note">Perceptual and semantic metrics for evaluating saliency explanations; Bayesian teaching.</span>
+              <span class="cv-note">Government-funded DARPA program: perceptual and semantic metrics for evaluating saliency explanations (Applied AI Letters, first author); Bayesian teaching.</span>
             </li>
             <li>
               <strong>Research Coadjutant, sensorimotor neuroscience</strong>
               <span class="cv-where"><span class="cv-org">Center for Cognitive Science, Rutgers University, New Brunswick</span> &nbsp;·&nbsp; Sep 2018–Nov 2020</span>
-              <span class="cv-note">EEG brain-machine interface study of learning without proprioception; wearable-sensor digital biomarkers for autism.</span>
+              <span class="cv-note">EEG brain-machine interface study of learning without proprioception (ACM MOCO, first author); wearable-sensor digital biomarkers for autism (J. Personalized Medicine, first author). Research commercialization partnership with an NJ-based tech startup through Rutgers' Office of Technology Commercialization.</span>
             </li>
             <li>
               <strong>Project Engineer</strong>
@@ -472,6 +512,16 @@
     const toggle = document.querySelector('.nav-toggle');
     const navLinks = document.querySelector('.nav-links');
     if (toggle) toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    // Intro experience tabs
+    const expTabs = document.querySelectorAll('#about .exp-tab');
+    const expPanels = document.querySelectorAll('#about .exp-panel');
+    expTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        expTabs.forEach(t => t.classList.toggle('active', t === tab));
+        expPanels.forEach(p => p.classList.toggle('active', p.dataset.exp === tab.dataset.exp));
+      });
+    });
 
     // Publication tabs: filter the published papers; working papers stay fixed in the side column
     const tabs = document.querySelectorAll('#research .pub-tab');

@@ -961,3 +961,33 @@ img { max-width: 100%; display: block; }
 @media (max-width: 860px) {
   .pub-main .pub-row { grid-template-columns: 1fr; }
 }
+
+/* ═══ INTRO EXPERIENCE TABS ═══ */
+.hero-lead { font-size: 1.08rem; color: var(--text); }
+.exp-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.4rem 0 1rem; }
+.exp-panel {
+  display: none;
+  max-width: 680px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--teal);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.4rem;
+}
+.exp-panel.active { display: block; animation: expFade 0.25s ease; }
+@keyframes expFade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.exp-meta { font-size: 0.82rem; color: var(--text-light); margin-bottom: 0.6rem; line-height: 1.5; }
+.exp-org { color: var(--teal); font-weight: 600; }
+.exp-text { font-size: 0.95rem; color: #374560; line-height: 1.75; margin-bottom: 0.75rem; }
+.exp-text strong { color: var(--text); font-weight: 600; }
+.exp-points { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
+.exp-points li {
+  font-size: 0.88rem; color: var(--text-muted); line-height: 1.6;
+  padding-left: 1rem; position: relative;
+}
+.exp-points li::before {
+  content: ''; position: absolute; left: 0; top: 0.6em;
+  width: 5px; height: 5px; border-radius: 50%; background: var(--teal);
+}
+.exp-points strong { color: var(--text); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .exp-panel.active { animation: none; } }
