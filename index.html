@@ -468,13 +468,9 @@
         </div>
 
         <div class="cv-main">
-          <div class="pub-tabs cv-tabs" role="tablist">
-            <button class="pub-tab cv-tab active" role="tab" data-cv="edu">Education</button>
-            <button class="pub-tab cv-tab" role="tab" data-cv="skills">Skills</button>
-            <button class="pub-tab cv-tab" role="tab" data-cv="service">Service &amp; Volunteering</button>
-          </div>
-
-          <div class="cv-block cv-panel active" data-cv="edu" role="tabpanel">
+          <div class="cv-stack cv-stack-edu">
+            <h3 class="pub-group-label label-blue">Education</h3>
+            <div class="cv-block cv-stack-box">
           <ul class="cv-list">
             <li>
               <strong>MS Artificial Intelligence (in progress)</strong>
@@ -489,9 +485,12 @@
               <span class="cv-where"><span class="cv-org">Rajasthan Technical University</span> &nbsp;·&nbsp; 2008–2012</span>
             </li>
           </ul>
+            </div>
           </div>
 
-          <div class="cv-block cv-panel" data-cv="skills" role="tabpanel">
+          <div class="cv-stack cv-stack-skills">
+            <h3 class="pub-group-label label-purple">Skills</h3>
+            <div class="cv-block cv-stack-box">
           <ul class="skills-list">
             <li><span class="skills-cat">Embodied AI</span><span class="skills-val">Reinforcement learning (SAC, inverse RL), world models, MuJoCo simulation, contact-rich control, motion capture</span></li>
             <li><span class="skills-cat">Interpretability &amp; Safety</span><span class="skills-val">Linear probing, activation patching, refusal-direction analysis, sparse autoencoders, conformal prediction, evaluation of attribution methods</span></li>
@@ -500,9 +499,12 @@
             <li><span class="skills-cat">AI in Healthcare</span><span class="skills-val">EHR modelling, multi-cohort external validation, regulated deployment</span></li>
             <li><span class="skills-cat">Engineering</span><span class="skills-val">Python, PyTorch, HPC clusters, Linux, SQL, Azure ML</span></li>
           </ul>
+            </div>
           </div>
 
-          <div class="cv-block cv-panel" data-cv="service" role="tabpanel">
+          <div class="cv-stack cv-stack-service">
+            <h3 class="pub-group-label label-orange">Service &amp; Volunteering</h3>
+            <div class="cv-block cv-stack-box">
           <ul class="cv-list">
             <li>
               <strong>Volunteer research collaborator</strong>
@@ -513,6 +515,7 @@
               <span class="cv-where"><span class="cv-org">IEEE Transactions on Industrial Informatics</span></span>
             </li>
           </ul>
+            </div>
           </div>
         </div>
 
@@ -575,16 +578,6 @@
       tab.addEventListener('click', () => {
         expTabs.forEach(t => t.classList.toggle('active', t === tab));
         expPanels.forEach(p => p.classList.toggle('active', p.dataset.exp === tab.dataset.exp));
-      });
-    });
-
-    // Experience & Education tabs
-    const cvTabs = document.querySelectorAll('#experience .cv-tab');
-    const cvPanels = document.querySelectorAll('#experience .cv-panel');
-    cvTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        cvTabs.forEach(t => t.classList.toggle('active', t === tab));
-        cvPanels.forEach(p => p.classList.toggle('active', p.dataset.cv === tab.dataset.cv));
       });
     });
 
