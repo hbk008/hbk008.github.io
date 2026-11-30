@@ -1166,3 +1166,24 @@ a.nav-logo { color: var(--text); }
 a.nav-logo:hover { color: var(--teal); }
 .nav-links a.active { color: var(--teal); font-weight: 600; }
 .page-first { padding-top: 3.5rem; min-height: 40vh; }
+
+/* ═══ ROLES LINE: bigger and bolder (About + Contact on every page) ═══ */
+.hero-open {
+  font-size: 1.1rem; font-weight: 600; line-height: 1.7;
+  color: var(--text);
+  background: var(--teal-light);
+  border-left: 4px solid var(--teal);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 0.85rem 1.1rem;
+}
+.hero-open strong { color: var(--teal); font-weight: 800; }
+.contact-intro {
+  font-size: 1.15rem; font-weight: 600; color: var(--text);
+  max-width: 640px; line-height: 1.6;
+}
+.role-label { font-size: 1.2rem; font-weight: 800; }
+.role-val { font-size: 0.95rem; font-weight: 500; color: #374560; }
+@media (max-width: 580px) {
+  .hero-open { font-size: 1rem; }
+  .contact-intro { font-size: 1.05rem; }
+}
