@@ -1228,3 +1228,40 @@ a.nav-logo:hover { color: var(--teal); }
 .nav-logo { white-space: nowrap; }
 .nav-links { gap: 1.5rem; }
 .nav-links a { white-space: nowrap; font-size: 0.97rem; }
+
+/* ═══ ABOUT PAGE STORY: theme, section labels, "Where I'm heading" ═══ */
+.hero-theme {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight: 700; line-height: 1.15;
+  letter-spacing: -0.02em; color: var(--text);
+  margin-bottom: 1rem;
+}
+.hero-section-label {
+  font-family: var(--font-display); font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal);
+  margin: 2rem 0 0.2rem;
+  display: flex; align-items: center; gap: 0.75rem;
+}
+.hero-section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+.hero-section-label + .exp-tabs { margin-top: 0.8rem; }
+.toward-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.9rem;
+}
+.toward-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-top: 3px solid var(--teal); border-radius: var(--radius);
+  padding: 1.1rem 1.25rem; box-shadow: var(--shadow-sm);
+}
+.toward-blue { border-top-color: var(--blue); }
+.toward-purple { border-top-color: var(--purple); }
+.toward-orange { border-top-color: var(--orange); }
+.toward-title {
+  font-family: var(--font-display); font-size: 1.02rem; font-weight: 700;
+  color: var(--text); margin-bottom: 0.45rem; line-height: 1.35;
+}
+.toward-text { font-size: 0.9rem; color: #374560; line-height: 1.7; }
+.toward-thread {
+  margin-top: 1rem; font-size: 0.98rem; font-weight: 600; color: var(--text);
+  font-style: italic;
+}
+@media (max-width: 760px) { .toward-grid { grid-template-columns: 1fr; } }
