@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Harshit Bokadia | AI Researcher</title>
+  <meta name="description" content="Harshit Bokadia: AI researcher in embodied AI and AI safety, with experience in healthcare AI, brain-machine interfaces, wearables, and industrial AI." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,14 +15,14 @@
   <!-- NAV -->
   <nav class="nav">
     <div class="nav-inner">
-      <span class="nav-logo">Harshit Bokadia</span>
+      <a class="nav-logo" href="index.html">Harshit Bokadia</a>
       <div class="nav-right">
         <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#research">Publications</a></li>
-          <li><a href="#experience">Experience &amp; Education</a></li>
-          <li><a href="#consulting">Consulting</a></li>
-          <li><a href="#blog">Blog</a></li>
+          <li><a href="index.html" class="active" aria-current="page">About</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="experience.html">Experience &amp; Education</a></li>
+          <li><a href="consulting.html">Consulting</a></li>
+          <li><a href="blog.html">Blog</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <a class="nav-cv" href="https://drive.google.com/file/d/1RNbBvpKWK87Gv5shCLjQRMqjhh9fxQZf/view?usp=sharing" target="_blank" rel="noopener">CV (PDF) ↗</a>
@@ -116,7 +117,7 @@
             <div class="exp-side">
               <p class="exp-side-label">Key work</p>
               <ul class="exp-points">
-              <li><strong>Physical AI safety:</strong> working paper <em>Knowing but Not Stopping</em>, probing and refusal-direction analysis of robot foundation models (π0.5, MolmoAct2), targeting 2027 workshops (<a href="#research">see Publications</a>)</li>
+              <li><strong>Physical AI safety:</strong> working paper <em>Knowing but Not Stopping</em>, probing and refusal-direction analysis of robot foundation models (π0.5, MolmoAct2), targeting 2027 workshops (<a href="publications.html">see Publications</a>)</li>
               <li><strong>Alignment and control:</strong> projects on aligning model behavior and on control protocols that keep AI systems safe even if they are misaligned</li>
               <li><strong>ARENA, completed in full:</strong> transformers from scratch, mechanistic interpretability, RL and RLHF, LLM evaluations</li>
               </ul>
@@ -139,7 +140,7 @@
               <li>Learning from proprioceptive and tactile signals under partial observability</li>
               <li>Low-dimensional muscle-synergy action space</li>
               <li>Earlier phase: Bayesian inverse RL from human motion capture for real-time task adaptation</li>
-              <li>Working paper in progress (<a href="#research">see Publications</a>)</li>
+              <li>Working paper in progress (<a href="publications.html">see Publications</a>)</li>
               </ul>
             </div>
           </div>
@@ -230,338 +231,6 @@
     </div>
   </section>
 
-  <!-- PUBLICATIONS -->
-  <section id="research" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title reveal">Publications</h2>
-        <a href="https://scholar.google.ca/citations?user=QxgwOOcAAAAJ&hl=en" target="_blank" class="scholar-badge">
-          Google Scholar &nbsp;·&nbsp; 88 citations &nbsp;·&nbsp; h-index 4 ↗
-        </a>
-      </div>
-
-      <div class="pub-split">
-
-        <aside class="pub-side">
-          <h3 class="pub-group-label label-orange">Working papers</h3>
-
-        <div class="pub-row pub-row-full wp-card">
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">TARA AI Safety Fellowship · targeting 2027 workshops</span></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="wip-badge">In Progress</span></p>
-            <p class="pub-title">Knowing but Not Stopping: Probe-Grounded Runtime Monitors for Robot Foundation Models</p>
-            <p class="pub-desc">
-              Robot foundation models often stop refusing hazardous instructions after action training.
-              Is their knowledge of danger erased, silenced, or rewired? If it is still there, a calibrated
-              probe on the model's activations can act as a runtime monitor that halts the robot.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> Linear probing · Refusal directions · Conformal prediction · LIBERO · π0.5 · MolmoAct2</p>
-          </div>
-        </div>
-
-        <div class="pub-row pub-row-full wp-card">
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">SUTD · 2026</span></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="wip-badge">In Progress</span></p>
-            <p class="pub-title">Intrinsically Motivated Reinforcement Learning for Contact-Rich Musculoskeletal Control</p>
-            <p class="pub-desc">
-              Soft Actor-Critic agents that learn contact-rich control of a simulated musculoskeletal
-              arm in MuJoCo from intrinsic rewards, using learned forward models of body and
-              environment dynamics.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> Soft Actor-Critic · Intrinsic motivation · Forward models · MuJoCo · Bayesian inverse RL</p>
-          </div>
-        </div>
-
-        <div class="pub-row pub-row-full wp-card">
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">SickKids Hospital, Toronto (volunteer collaboration)</span></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="wip-badge">In Progress</span></p>
-            <p class="pub-title">Classifying Cell States from Live-Cell Microscopy Time Series</p>
-            <p class="pub-desc">
-              BiLSTM classifier of cell states from live-cell microscopy time series, with the full
-              pipeline built and run on a national HPC cluster.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> BiLSTM · Time-series deep learning · HPC</p>
-          </div>
-        </div>
-        </aside>
-
-        <div class="pub-main">
-          <div class="pub-tabs">
-            <button class="pub-tab active" data-tab="all">All published</button>
-            <button class="pub-tab" data-tab="xai">XAI &amp; Representation</button>
-            <button class="pub-tab" data-tab="embodied">Neuroscience, BMI &amp; Wearables</button>
-            <button class="pub-tab" data-tab="clinical">Clinical ML</button>
-          </div>
-
-        <div data-tab="xai" class="pub-row reveal featured-pub">
-          <div class="pub-figure">
-            <a class="fig-link" href="assets/xai.jpg" target="_blank" rel="noopener" title="Open full-size figure"><img src="assets/xai.jpg" alt="Saliency map comparison grid for melanoma" /></a>
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Applied AI Letters</span> <span class="pub-meta-info">· 2022 · DARPA XAI program</span> · <a href="https://doi.org/10.1002/ail2.77" target="_blank">DOI ↗</a></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="first-author-badge">First Author</span> <span class="author-other">, Yang S.C.H., Li Z., Folke T., Shafto P.</span></p>
-            <p class="pub-title">Evaluating Perceptual and Semantic Interpretability of Saliency Methods: A Case Study of Melanoma</p>
-            <p class="pub-desc">
-              Two metrics for evaluating saliency explanations: a perceptual one (how coherent the
-              attribution map looks) and a semantic one (overlap with the features dermatologists use).
-              Six attribution methods benchmarked on a melanoma classifier.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> Grad-CAM · SHAP · LIME · RISE · Occlusion · PyTorch</p>
-          </div>
-        </div>
-
-        <div data-tab="xai" class="pub-row reveal">
-          <div class="pub-figure">
-            <a class="fig-link" href="assets/kdd.jpg" target="_blank" rel="noopener" title="Open full-size figure"><img src="assets/kdd.jpg" alt="HRR embedding visualization" /></a>
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">ACM KDD Workshop on Knowledge-Infused Learning</span> <span class="pub-meta-info">· 2024</span> · <a href="https://openreview.net/forum?id=LN4zA2D8vd" target="_blank">OpenReview ↗</a></p>
-            <p class="pub-authors"><span class="author-other">Hu B.X., Yu T., Tuinstra T., Rezai R., </span><span class="author-me">Bokadia H.</span> <span class="coauthor-badge">Co-Author</span><span class="author-other">, DiMaio R., Tripp B.P.</span></p>
-            <p class="pub-title">Encoding Medical Ontologies with Holographic Reduced Representations for Transformers</p>
-            <p class="pub-desc">
-              A neurosymbolic method that encodes the SNOMED-CT ontology into transformer embeddings with
-              holographic reduced representations, a vector-symbolic architecture. The structured embeddings
-              generalize better to diagnoses unseen during training.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> Holographic reduced representations · SNOMED-CT · MIMIC-IV · Transformers</p>
-          </div>
-        </div>
-
-        <div data-tab="clinical" class="pub-row reveal">
-          <div class="pub-figure">
-            <a class="fig-link" href="assets/meds.jpg" target="_blank" rel="noopener" title="Open full-size figure"><img src="assets/meds.jpg" alt="Study pipeline: EMR and research cohorts feeding stacked-ensemble models with external validation" /></a>
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Translational Psychiatry</span> <span class="pub-meta-info">· 2026</span> · <a href="https://www.nature.com/articles/s41398-026-04541-1" target="_blank">Nature ↗</a></p>
-            <p class="pub-authors"><span class="author-other">Vandewouw M.M., Niroomand K., </span><span class="author-me">Bokadia H.</span> <span class="coauthor-badge">Co-Author</span><span class="author-other">, et al.</span></p>
-            <p class="pub-title">A Precision Health Approach to Medication Management in Neurodevelopmental Conditions: Model Development and Validation Using Four International Cohorts</p>
-            <p class="pub-desc">
-              Stacked ensembles (gradient boosting and deep neural networks) that predict psychotropic
-              prescribing for neurodivergent children, reaching AUROC 0.75 to 0.87, with external
-              validation on two independent cohorts.
-            </p>
-          </div>
-        </div>
-
-        <div data-tab="clinical" class="pub-row reveal">
-          <div class="pub-figure">
-            <a class="fig-link" href="assets/sem.jpg" target="_blank" rel="noopener" title="Open full-size figure"><img src="assets/sem.jpg" alt="Structural equation model linking autism features, physiological arousal, emotion dysregulation, and anxiety" /></a>
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">SSRN Preprint</span> <span class="pub-meta-info">· 2025</span> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5270022" target="_blank">SSRN ↗</a></p>
-            <p class="pub-authors"><span class="author-other">Syed B., Vandewouw M.M., Cardy R.E., Carbone J., Niroomand K., </span><span class="author-me">Bokadia H.</span> <span class="coauthor-badge">Co-Author</span><span class="author-other">, et al.</span></p>
-            <p class="pub-title">The Contributions of Autism Traits, Physiological Arousal, and Emotion Dysregulation to Anxiety: A Structural Equation Modeling Study</p>
-            <p class="pub-desc">
-              Structural equation model of how autism features, physiological arousal, and emotion
-              dysregulation relate to anxiety in children. Emotion dysregulation, not arousal, carried the
-              link to anxiety. I contributed the biosignal analysis of wearable physiological arousal data.
-            </p>
-          </div>
-        </div>
-
-        <div data-tab="embodied" class="pub-row reveal featured-pub">
-          <div class="pub-figure">
-            <a class="fig-link" href="assets/moco.jpg" target="_blank" rel="noopener" title="Open full-size figure"><img src="assets/moco.jpg" alt="EEG neural connectivity pipeline" /></a>
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">ACM MOCO 2020</span> · <a href="https://doi.org/10.1145/3401956.3404232" target="_blank">DOI ↗</a></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="first-author-badge">First Author</span> <span class="author-other">, Cole J., Torres E.B.</span></p>
-            <p class="pub-title">Neural Connectivity Evolution during Adaptive Learning with and without Proprioception</p>
-            <p class="pub-desc">
-              EEG brain-machine interface study in which participants learned cursor control with and
-              without proprioceptive feedback. Network analysis of EEG connectivity shows how cortical
-              communication reorganizes during learning when sensory feedback is impoverished.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> EEG · Brain-machine interface · Cross-coherence · Graph-theoretic connectivity</p>
-          </div>
-        </div>
-
-        <div data-tab="embodied" class="pub-row reveal featured-pub">
-          <div class="pub-figure">
-            <a class="fig-link" href="assets/ados.jpg" target="_blank" rel="noopener" title="Open full-size figure"><img src="assets/ados.jpg" alt="Digitized ADOS biosensor figure" /></a>
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Journal of Personalized Medicine</span> <span class="pub-meta-info">· 2020</span> · <a href="https://doi.org/10.3390/jpm10040159" target="_blank">DOI ↗</a></p>
-            <p class="pub-authors"><span class="author-me">Bokadia H.</span> <span class="first-author-badge">First Author</span> <span class="author-other">, Rai R., Torres E.B.</span></p>
-            <p class="pub-title">Digitized ADOS: Social Interactions beyond the Limits of the Naked Eye</p>
-            <p class="pub-desc">
-              Wearable motion sensors during autism assessments (ADOS) capture sub-second movement
-              coupling between child and clinician that observers cannot see. Network analysis of this
-              coupling yields digital biomarkers of social coordination.
-            </p>
-            <p class="pub-methods"><strong>Methods:</strong> Wearable inertial sensors · Cross-coherence · Network connectivity</p>
-          </div>
-        </div>
-
-        <div data-tab="clinical" class="pub-row pub-row-full reveal">
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Clinical Child and Family Psychology Review</span> <span class="pub-meta-info">· 2024</span> · <a href="https://link.springer.com/article/10.1007/s10567-023-00462-3" target="_blank">Springer ↗</a></p>
-            <p class="pub-authors"><span class="author-other">Mahjoob M., Paul T., Carbone J., </span><span class="author-me">Bokadia H.</span> <span class="coauthor-badge">Co-Author</span><span class="author-other">, et al.</span></p>
-            <p class="pub-title">Predictors of Health-Related Quality of Life in Neurodivergent Children: A Systematic Review</p>
-          </div>
-        </div>
-
-        <div data-tab="clinical" class="pub-row reveal">
-          <div class="pub-figure">
-            <a class="fig-link" href="assets/zuhair.jpg" target="_blank" rel="noopener" title="Open full-size figure"><img src="assets/zuhair.jpg" alt="Research poster on sociodemographic bias in adaptive functioning data" /></a>
-          </div>
-          <div class="pub-content">
-            <p class="pub-venue"><span class="pub-journal">Research Poster, Holland Bloorview</span> <span class="pub-meta-info">· 2024</span> · <a href="https://hollandbloorview.ca/sites/default/files/2024-07/Zuhair%20Qureshi%20poster.pdf" target="_blank">Poster ↗</a></p>
-            <p class="pub-authors"><span class="author-other">Qureshi Z., </span><span class="author-me">Bokadia H.</span> <span class="coauthor-badge">Mentor</span><span class="author-other">, Kushki A.</span></p>
-            <p class="pub-title">Characterizing Sociodemographic Biases in Adaptive Functioning Data in Neurodivergent Children</p>
-            <p class="pub-desc">
-              Mentored intern study on POND Network data (n=1,254) using gradient boosting to surface
-              disparities in adaptive functioning scores across socioeconomic status, sex, and ethnicity.
-            </p>
-          </div>
-        </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title reveal">Experience &amp; Education</h2>
-        <a class="cv-cta cv-cta-inline" href="https://drive.google.com/file/d/1RNbBvpKWK87Gv5shCLjQRMqjhh9fxQZf/view?usp=sharing" target="_blank" rel="noopener">Full CV (PDF) ↗</a>
-      </div>
-
-      <div class="cv-split">
-
-        <div class="cv-side">
-          <h3 class="pub-group-label label-teal">Experience</h3>
-          <div class="cv-block cv-side-scroll">
-          <ul class="cv-list">
-            <li>
-              <strong>Research Associate, Embodied AI</strong>
-              <span class="cv-where"><span class="cv-org">Singapore University of Technology and Design (SUTD)</span> &nbsp;·&nbsp; Mar 2026–present</span>
-              <span class="cv-note">Soft Actor-Critic agents for contact-rich musculoskeletal control in MuJoCo; intrinsic rewards; learned forward models from proprioceptive and tactile signals. Earlier phase: Bayesian inverse RL from human motion capture.</span>
-            </li>
-            <li>
-              <strong>AI Safety Fellow (part-time)</strong>
-              <span class="cv-where"><span class="cv-org">TARA (Technical Alignment Research Accelerator), Singapore</span> &nbsp;·&nbsp; Sep–Dec 2026</span>
-              <span class="cv-note">AI safety across alignment, AI control, and physical AI safety. Main project: probing vision-language-action models to see whether they still know an instruction is hazardous, and turning that signal into a calibrated runtime monitor. Completed the full ARENA curriculum: transformers, mechanistic interpretability, RL and RLHF, evaluations.</span>
-            </li>
-            <li>
-              <strong>Data Scientist</strong>
-              <span class="cv-where"><span class="cv-org">Waypoint Centre for Mental Health Care, Ontario</span> &nbsp;·&nbsp; May–Sep 2025</span>
-              <span class="cv-note">Led AI strategy and governance for hospital-wide adoption of AI in patient care and clinical decision-making. Took predictive models to production on Azure ML, integrated with the electronic health record and built to meet healthcare regulatory requirements, working with clinical leadership and care teams.</span>
-            </li>
-            <li>
-              <strong>Research Engineer</strong>
-              <span class="cv-where"><span class="cv-org">Holland Bloorview Kids Rehabilitation Hospital, Toronto</span> &nbsp;·&nbsp; Jan 2023–May 2025</span>
-              <span class="cv-note">Built stacked-ensemble models predicting psychotropic prescribing for neurodivergent children (AUROC 0.75 to 0.87, externally validated; Translational Psychiatry 2026). Built the data infrastructure and SQL pipelines for the multi-site POND Network studies. Worked across clinical leadership, non-profits, contract research organizations, and startups to align research, data, and clinical needs. Mentored interns from problem framing to write-up.</span>
-            </li>
-            <li>
-              <strong>Research Assistant II</strong>
-              <span class="cv-where"><span class="cv-org">Medical AI Group, University of Waterloo</span> &nbsp;·&nbsp; May–Dec 2022</span>
-              <span class="cv-note">Encoded the SNOMED-CT ontology into transformer embeddings with vector-symbolic architectures (ACM KDD workshop); trained transformers on MIMIC-IV. Partnered with a Toronto-based health-tech startup, leading a project applying deep generative models to FHIR health data.</span>
-            </li>
-            <li>
-              <strong>NeuroAI Intern (volunteer)</strong>
-              <span class="cv-where"><span class="cv-org">Mila, Quebec AI Institute (remote)</span> &nbsp;·&nbsp; Jul–Nov 2021</span>
-              <span class="cv-note">Neural ODEs and generative models of large-scale brain dynamics from EEG.</span>
-            </li>
-            <li>
-              <strong>Research Coadjutant, DARPA XAI program</strong>
-              <span class="cv-where"><span class="cv-org">Cognitive and Data Science Lab, Rutgers University, Newark</span> &nbsp;·&nbsp; Dec 2020–Jul 2021</span>
-              <span class="cv-note">Government-funded DARPA program: perceptual and semantic metrics for evaluating saliency explanations (Applied AI Letters, first author); Bayesian teaching.</span>
-            </li>
-            <li>
-              <strong>Research Coadjutant, sensorimotor neuroscience</strong>
-              <span class="cv-where"><span class="cv-org">Center for Cognitive Science, Rutgers University, New Brunswick</span> &nbsp;·&nbsp; Sep 2018–Nov 2020</span>
-              <span class="cv-note">EEG brain-machine interface study of learning without proprioception (ACM MOCO, first author); wearable-sensor digital biomarkers for autism (J. Personalized Medicine, first author). Research commercialization partnership with an NJ-based tech startup through Rutgers' Office of Technology Commercialization.</span>
-            </li>
-            <li>
-              <strong>Project Engineer</strong>
-              <span class="cv-where"><span class="cv-org">UltraTech Cement, Aditya Birla Group, India</span> &nbsp;·&nbsp; Sep 2012–Apr 2014</span>
-              <span class="cv-note">Industrial sensor analytics, reliability and fault diagnosis, production-line simulation.</span>
-            </li>
-          </ul>
-          </div>
-        </div>
-
-        <div class="cv-main">
-          <div class="cv-stack cv-stack-edu">
-            <h3 class="pub-group-label label-blue">Education</h3>
-            <div class="cv-block cv-stack-box">
-          <ul class="cv-list">
-            <li>
-              <strong>MS Artificial Intelligence (in progress)</strong>
-              <span class="cv-where"><span class="cv-org">University of Texas at Austin, part-time</span> &nbsp;·&nbsp; 2024–2027</span>
-            </li>
-            <li>
-              <strong>MS Industrial &amp; Systems Engineering</strong>
-              <span class="cv-where"><span class="cv-org">Rutgers University</span> &nbsp;·&nbsp; 2016–2018</span>
-            </li>
-            <li>
-              <strong>BTech Mechanical Engineering</strong>
-              <span class="cv-where"><span class="cv-org">Rajasthan Technical University</span> &nbsp;·&nbsp; 2008–2012</span>
-            </li>
-          </ul>
-            </div>
-          </div>
-
-          <div class="cv-stack cv-stack-skills">
-            <h3 class="pub-group-label label-purple">Skills</h3>
-            <div class="cv-block cv-stack-box">
-          <ul class="skills-list">
-            <li><span class="skills-cat">Embodied AI</span><span class="skills-val">Reinforcement learning (SAC, inverse RL), world models, MuJoCo simulation, contact-rich control, motion capture</span></li>
-            <li><span class="skills-cat">Interpretability &amp; Safety</span><span class="skills-val">Linear probing, activation patching, refusal-direction analysis, sparse autoencoders, conformal prediction, evaluation of attribution methods</span></li>
-            <li><span class="skills-cat">Representation &amp; LLMs</span><span class="skills-val">Vector-symbolic architectures, transformers, LoRA/QLoRA, RLHF, DPO, quantization, vLLM</span></li>
-            <li><span class="skills-cat">Neurotechnology</span><span class="skills-val">EEG brain-machine interfaces, network connectivity analysis, wearable motion sensing</span></li>
-            <li><span class="skills-cat">AI in Healthcare</span><span class="skills-val">EHR modelling, multi-cohort external validation, regulated deployment</span></li>
-            <li><span class="skills-cat">Engineering</span><span class="skills-val">Python, PyTorch, HPC clusters, Linux, SQL, Azure ML</span></li>
-          </ul>
-            </div>
-          </div>
-
-          <div class="cv-stack cv-stack-service">
-            <h3 class="pub-group-label label-orange">Service &amp; Volunteering</h3>
-            <div class="cv-block cv-stack-box">
-          <ul class="cv-list">
-            <li>
-              <strong>Volunteer research collaborator</strong>
-              <span class="cv-where"><span class="cv-org">SickKids Hospital, Toronto</span> &nbsp;·&nbsp; ongoing</span>
-            </li>
-            <li>
-              <strong>Reviewer</strong>
-              <span class="cv-where"><span class="cv-org">IEEE Transactions on Industrial Informatics</span></span>
-            </li>
-          </ul>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="cv-download">
-        <p class="cv-request-note"><a href="https://drive.google.com/file/d/1RNbBvpKWK87Gv5shCLjQRMqjhh9fxQZf/view?usp=sharing" target="_blank">View / Download full CV (PDF) ↗</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONSULTING -->
-  <section id="consulting" class="section section-alt">
-    <div class="container">
-      <h2 class="section-title reveal">Consulting</h2>
-      <p class="coming-soon-note">Coming soon.</p>
-    </div>
-  </section>
-
-  <!-- BLOG -->
-  <section id="blog" class="section">
-    <div class="container">
-      <h2 class="section-title reveal">Blog</h2>
-      <p class="coming-soon-note">Coming soon.</p>
-    </div>
-  </section>
-
   <!-- CONTACT -->
   <section id="contact" class="section section-alt">
     <div class="container contact-section">
@@ -605,70 +274,7 @@
     </div>
   </footer>
 
-  <script>
-    // Smooth scroll for in-page links
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener('click', e => {
-        e.preventDefault();
-        const t = document.querySelector(a.getAttribute('href'));
-        if (t) t.scrollIntoView({ behavior: 'smooth' });
-        navLinks.classList.remove('open');
-      });
-    });
-
-    // Mobile menu
-    const toggle = document.querySelector('.nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    if (toggle) toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
-
-    // Intro experience tabs
-    const expTabs = document.querySelectorAll('#about .exp-tab');
-    const expPanels = document.querySelectorAll('#about .exp-panel');
-    expTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        expTabs.forEach(t => t.classList.toggle('active', t === tab));
-        expPanels.forEach(p => p.classList.toggle('active', p.dataset.exp === tab.dataset.exp));
-      });
-    });
-
-    // Publication tabs: filter the published papers; working papers stay fixed in the side column
-    const tabs = document.querySelectorAll('#research .pub-tab');
-    const cards = document.querySelectorAll('#research .pub-main .pub-row[data-tab]');
-    tabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        tabs.forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        const selected = tab.dataset.tab;
-        cards.forEach(c => {
-          c.style.display = (selected === 'all' || c.dataset.tab === selected) ? '' : 'none';
-        });
-      });
-    });
-
-    // Scroll reveal
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('revealed');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => revealObserver.observe(el));
-
-    // Active nav highlight
-    const navObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute('id');
-          document.querySelectorAll('.nav-links a').forEach(a => {
-            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
-          });
-        }
-      });
-    }, { threshold: 0.3 });
-    document.querySelectorAll('section[id]').forEach(s => navObserver.observe(s));
-  </script>
+  <script src="site.js"></script>
 
 </body>
 </html>

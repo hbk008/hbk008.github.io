@@ -1160,3 +1160,9 @@ img { max-width: 100%; display: block; }
 @media (max-width: 860px) {
   .pub-main .pub-row { grid-template-columns: 1fr; }
 }
+
+/* ═══ MULTI-PAGE ═══ */
+a.nav-logo { color: var(--text); }
+a.nav-logo:hover { color: var(--teal); }
+.nav-links a.active { color: var(--teal); font-weight: 600; }
+.page-first { padding-top: 3.5rem; min-height: 40vh; }
