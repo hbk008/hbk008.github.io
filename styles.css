@@ -1090,3 +1090,37 @@ img { max-width: 100%; display: block; }
 .cv-org { font-size: 0.9rem; }
 .coming-soon-note { padding: 1.5rem 0 0; }
 @media (max-width: 1100px) and (min-width: 581px) { .nav-links { gap: 1.1rem; } .nav-links a { font-size: 0.92rem; } }
+
+/* ═══ OPEN-TO ROLES ═══ */
+.hero-open {
+  border-left: 3px solid var(--teal);
+  padding-left: 0.9rem;
+  margin-top: 0.2rem;
+}
+.roles-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 1rem; max-width: 780px; margin: 0 auto 0.9rem; text-align: left;
+}
+.role-card {
+  display: flex; flex-direction: column; gap: 0.3rem;
+  background: var(--surface); border: 1px solid var(--border);
+  border-top: 3px solid var(--teal);
+  border-radius: var(--radius); padding: 1rem 1.1rem;
+  box-shadow: var(--shadow-sm);
+}
+.role-evaluate { border-top-color: var(--blue); }
+.role-ship { border-top-color: var(--orange); }
+.role-label {
+  font-family: var(--font-display); font-size: 1rem; font-weight: 700; color: var(--text);
+}
+.role-val { font-size: 0.86rem; color: var(--text-muted); line-height: 1.55; }
+.roles-where { font-size: 0.85rem; color: var(--text-light); margin-bottom: 2rem; }
+@media (max-width: 680px) { .roles-grid { grid-template-columns: 1fr; } }
+
+/* Phones/tablets: let the stacked boxes grow naturally (fixes Skills overflowing onto Blog/Contact) */
+@media (max-width: 960px) {
+  .cv-main { height: auto; }
+  .cv-stack, .cv-stack-edu, .cv-stack-skills, .cv-stack-service { flex: none; max-height: none; }
+  .cv-stack-box, .cv-side-scroll { overflow: visible; max-height: none; }
+  .cv-stack-box .skills-list li { grid-template-columns: 1fr; gap: 0.1rem; }
+}
