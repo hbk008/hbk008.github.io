@@ -20,7 +20,6 @@
           <li><a href="#about">About</a></li>
           <li><a href="#research">Publications</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Side Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <a class="nav-cv" href="https://drive.google.com/file/d/1RNbBvpKWK87Gv5shCLjQRMqjhh9fxQZf/view?usp=sharing" target="_blank" rel="noopener">CV (PDF) ↗</a>
@@ -81,8 +80,8 @@
         <p class="hero-bio">
           For more than a decade I have taken data-driven systems from research to real use across
           <strong>manufacturing, wearables, brain-machine interfaces, healthcare, and now robotics</strong>,
-          working with hospitals, industry, startups, non-profits, and government-funded programs
-          along the way.
+          working with hospitals, industry, startups, non-profits, and government-funded programs, and
+          shipping my own AI product along the way.
         </p>
 
         <div class="exp-tabs" role="tablist">
@@ -90,82 +89,130 @@
           <button class="pub-tab exp-tab" role="tab" data-exp="embodied">Embodied AI</button>
           <button class="pub-tab exp-tab" role="tab" data-exp="health">AI in Healthcare</button>
           <button class="pub-tab exp-tab" role="tab" data-exp="neuro">Neurotech &amp; Wearables</button>
+          <button class="pub-tab exp-tab" role="tab" data-exp="product">Product &amp; Ventures</button>
           <button class="pub-tab exp-tab" role="tab" data-exp="industry">Industrial AI &amp; Manufacturing</button>
         </div>
 
         <div class="exp-panel active" data-exp="safety" role="tabpanel">
-          <p class="exp-meta"><span class="exp-org">TARA AI Safety Fellowship</span> · Singapore · 2026–now</p>
-          <p class="exp-text">
-            When a vision-language model is trained to output robot actions, it often loses the ability
-            to refuse hazardous instructions. I use <strong>mechanistic interpretability</strong> to ask
-            whether its knowledge of danger is erased, silenced, or rewired, and whether that signal can
-            become a <strong>calibrated runtime monitor</strong> that stops the robot before it acts.
-          </p>
-          <ul class="exp-points">
-            <li>Working paper: <em>Knowing but Not Stopping</em>, targeting 2027 workshops</li>
-            <li>Probing and refusal-direction analysis of robot foundation models (π0.5, MolmoAct2)</li>
-            <li>ARENA curriculum: mechanistic interpretability, RL and RLHF, evaluations</li>
-          </ul>
+          <p class="exp-meta"><span class="exp-org">TARA AI Safety Fellowship</span> <span class="exp-when">Singapore · 2026–now</span></p>
+          <div class="exp-body">
+            <p class="exp-text">
+              When a vision-language model is trained to output robot actions, it often loses the ability
+              to refuse hazardous instructions. I use <strong>mechanistic interpretability</strong> to ask
+              whether its knowledge of danger is erased, silenced, or rewired, and whether that signal can
+              become a <strong>calibrated runtime monitor</strong> that stops the robot before it acts.
+            </p>
+            <div class="exp-side">
+              <p class="exp-side-label">Key work</p>
+              <ul class="exp-points">
+              <li>Working paper: <em>Knowing but Not Stopping</em>, targeting 2027 workshops (<a href="#research">see Publications</a>)</li>
+              <li>Probing and refusal-direction analysis of robot foundation models (π0.5, MolmoAct2)</li>
+              <li>ARENA curriculum: mechanistic interpretability, RL and RLHF, evaluations</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
         <div class="exp-panel" data-exp="embodied" role="tabpanel">
-          <p class="exp-meta"><span class="exp-org">Singapore University of Technology and Design (SUTD)</span> · Research Associate · 2026–now</p>
-          <p class="exp-text">
-            I train <strong>reinforcement learning agents</strong> (Soft Actor-Critic) to control a
-            <strong>simulated musculoskeletal arm in MuJoCo</strong> on contact-rich tasks, driven by
-            <strong>intrinsic rewards</strong> and <strong>learned forward models</strong> of body and
-            environment dynamics.
-          </p>
-          <ul class="exp-points">
-            <li>Learning from proprioceptive and tactile signals under partial observability</li>
-            <li>Low-dimensional muscle-synergy action space</li>
-            <li>Earlier phase: Bayesian inverse RL from human motion capture for real-time task adaptation</li>
-          </ul>
+          <p class="exp-meta"><span class="exp-org">Singapore University of Technology and Design (SUTD)</span> <span class="exp-when">Research Associate · 2026–now</span></p>
+          <div class="exp-body">
+            <p class="exp-text">
+              I train <strong>reinforcement learning agents</strong> (Soft Actor-Critic) to control a
+              <strong>simulated musculoskeletal arm in MuJoCo</strong> on contact-rich tasks, driven by
+              <strong>intrinsic rewards</strong> and <strong>learned forward models</strong> of body and
+              environment dynamics.
+            </p>
+            <div class="exp-side">
+              <p class="exp-side-label">Key work</p>
+              <ul class="exp-points">
+              <li>Learning from proprioceptive and tactile signals under partial observability</li>
+              <li>Low-dimensional muscle-synergy action space</li>
+              <li>Earlier phase: Bayesian inverse RL from human motion capture for real-time task adaptation</li>
+              <li>Working paper in progress (<a href="#research">see Publications</a>)</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
         <div class="exp-panel" data-exp="health" role="tabpanel">
-          <p class="exp-meta"><span class="exp-org">Holland Bloorview · Waypoint · University of Waterloo · DARPA XAI (Rutgers) · SickKids</span> · 2020–2025</p>
-          <p class="exp-text">
-            I have built clinical AI end to end: from <strong>validated research models</strong> to
-            <strong>production deployment and hospital-wide AI strategy</strong>, working with clinical
-            leadership, non-profits, contract research organizations, and startups.
-          </p>
-          <ul class="exp-points">
-            <li><strong>Prediction:</strong> medication prediction for neurodivergent children, AUROC 0.75 to 0.87, externally validated (<em>Translational Psychiatry</em> 2026)</li>
-            <li><strong>Deployment and strategy:</strong> led AI strategy and governance for hospital-wide adoption; shipped models on Azure ML integrated with the EHR</li>
-            <li><strong>Trustworthy AI:</strong> saliency evaluation metrics under DARPA XAI (<em>Applied AI Letters</em>, first author); vector-symbolic encoding of medical ontologies (ACM KDD workshop)</li>
-            <li><strong>Partnerships:</strong> multi-site POND Network data with hospital and non-profit partners; generative models on health records with a Toronto health-tech startup</li>
-          </ul>
+          <p class="exp-meta"><span class="exp-org">Holland Bloorview · Waypoint · University of Waterloo · DARPA XAI (Rutgers) · SickKids</span> <span class="exp-when">2020–2025</span></p>
+          <div class="exp-body">
+            <p class="exp-text">
+              I have built clinical AI end to end: from <strong>trustworthy, validated research models</strong>
+              to <strong>production deployment and hospital-wide AI strategy</strong>, working with clinical
+              leadership, non-profits, contract research organizations, and startups.
+            </p>
+            <div class="exp-side">
+              <p class="exp-side-label">Key work</p>
+              <ul class="exp-points">
+              <li><strong>Trustworthy AI:</strong> saliency evaluation metrics under DARPA XAI, first author (<a href="https://doi.org/10.1002/ail2.77" target="_blank" rel="noopener">Applied AI Letters 2022 ↗</a>); vector-symbolic encoding of medical ontologies (<a href="https://openreview.net/forum?id=LN4zA2D8vd" target="_blank" rel="noopener">ACM KDD workshop 2024 ↗</a>)</li>
+              <li><strong>Precision health:</strong> medication prediction for neurodivergent children, AUROC 0.75 to 0.87, externally validated (<a href="https://www.nature.com/articles/s41398-026-04541-1" target="_blank" rel="noopener">Translational Psychiatry 2026 ↗</a>)</li>
+              <li><strong>Deployment and strategy:</strong> led AI strategy and governance for hospital-wide adoption; shipped models on Azure ML integrated with the EHR</li>
+              <li><strong>Partnerships:</strong> multi-site POND Network data with hospital and non-profit partners; generative models on health records with a Toronto health-tech startup</li>
+              </ul>
+            </div>
+          </div>
         </div>
 
         <div class="exp-panel" data-exp="neuro" role="tabpanel">
-          <p class="exp-meta"><span class="exp-org">Rutgers University · Mila, Quebec AI Institute</span> · 2018–2021</p>
-          <p class="exp-text">
-            I started in motor neuroscience, building <strong>EEG brain-machine interfaces</strong> and
-            turning <strong>wearable motion sensors into digital biomarkers</strong>, in a
-            commercialization partnership with an NJ-based tech startup.
-          </p>
-          <ul class="exp-points">
-            <li>EEG brain-machine interface study of learning without proprioception (ACM MOCO, first author)</li>
-            <li>Wearable-sensor biomarkers of social coordination in autism assessments (<em>J. Personalized Medicine</em>, first author)</li>
-            <li>Neural ODE models of large-scale brain dynamics at Mila</li>
-          </ul>
+          <p class="exp-meta"><span class="exp-org">Rutgers University · Mila, Quebec AI Institute</span> <span class="exp-when">2018–2021</span></p>
+          <div class="exp-body">
+            <p class="exp-text">
+              I started in <strong>computational neuroscience</strong>, building <strong>EEG brain-machine
+              interfaces</strong> and turning <strong>wearable motion sensors into digital biomarkers</strong>,
+              in a commercialization partnership with an NJ-based tech startup.
+            </p>
+            <div class="exp-side">
+              <p class="exp-side-label">Key work</p>
+              <ul class="exp-points">
+              <li>EEG brain-machine interface study of learning without proprioception, first author (<a href="https://doi.org/10.1145/3401956.3404232" target="_blank" rel="noopener">ACM MOCO 2020 ↗</a>)</li>
+              <li>Wearable-sensor biomarkers of social coordination in autism assessments, first author (<a href="https://doi.org/10.3390/jpm10040159" target="_blank" rel="noopener">J. Personalized Medicine 2020 ↗</a>)</li>
+              <li>Wearable physiological arousal signals in a pediatric anxiety study (<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5270022" target="_blank" rel="noopener">SSRN 2025 ↗</a>)</li>
+              <li>Computational models of large-scale brain dynamics with Neural ODEs at Mila</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-panel" data-exp="product" role="tabpanel">
+          <p class="exp-meta"><span class="exp-org">Aether Wealth</span> <span class="exp-when">Independent product · live</span></p>
+          <div class="exp-body">
+            <p class="exp-text">
+              I designed and shipped <strong>Aether Wealth</strong>, an <strong>AI-powered investment
+              intelligence platform</strong>, taking it from product idea to a full-stack system live
+              in production.
+            </p>
+            <div class="exp-side">
+              <p class="exp-side-label">Key work</p>
+              <ul class="exp-points">
+              <li>Combines market data, institutional filings, and social sentiment into a Claude-powered reasoning layer</li>
+              <li>Portfolio-aware assistant with explainable, auditable insights</li>
+              <li>Cost-aware caching and per-user context; Next.js, TypeScript, PostgreSQL</li>
+              <li><a href="https://aether-wealth.vercel.app/" target="_blank" rel="noopener">Live product ↗</a></li>
+              </ul>
+            </div>
+          </div>
         </div>
 
         <div class="exp-panel" data-exp="industry" role="tabpanel">
-          <p class="exp-meta"><span class="exp-org">UltraTech Cement, Aditya Birla Group · Rutgers University</span> · 2012–2018</p>
-          <p class="exp-text">
-            My path to AI began on the factory floor. As a project engineer in an
-            <strong>Industry 4.0</strong> cement plant, I used <strong>industrial sensor data</strong> to
-            monitor processes and diagnose faults. My master's in industrial and systems engineering then
-            took me to <strong>deep learning for semiconductor manufacturing</strong>.
-          </p>
-          <ul class="exp-points">
-            <li><strong>Industry 4.0:</strong> IoT sensor analytics, process monitoring, and statistical reliability and fault diagnosis</li>
-            <li><strong>Operations:</strong> production-line simulation and supply chain analytics, coordinating contract firms, suppliers, engineering teams, and DuPont safety teams</li>
-            <li><strong>Semiconductors:</strong> MS thesis on deep learning for virtual metrology, predicting process-critical measurements from sensor data to cut costly physical measurement steps</li>
-            <li>Reviewer for <em>IEEE Transactions on Industrial Informatics</em></li>
-          </ul>
+          <p class="exp-meta"><span class="exp-org">UltraTech Cement, Aditya Birla Group · Rutgers University</span> <span class="exp-when">2012–2018</span></p>
+          <div class="exp-body">
+            <p class="exp-text">
+              My path to AI began on the factory floor. As a project engineer in an
+              <strong>Industry 4.0</strong> cement plant, I used <strong>industrial sensor data</strong> to
+              monitor processes and diagnose faults. My master's in industrial and systems engineering then
+              took me to <strong>deep learning for semiconductor manufacturing</strong>.
+            </p>
+            <div class="exp-side">
+              <p class="exp-side-label">Key work</p>
+              <ul class="exp-points">
+              <li><strong>Industry 4.0:</strong> IoT sensor analytics, process monitoring, and statistical reliability and fault diagnosis</li>
+              <li><strong>Operations:</strong> production-line simulation and supply chain analytics, coordinating contract firms, suppliers, engineering teams, and DuPont safety teams</li>
+              <li><strong>Semiconductors:</strong> MS thesis on deep learning for virtual metrology, predicting process-critical measurements from sensor data</li>
+              <li>Reviewer for <em>IEEE Transactions on Industrial Informatics</em></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -357,36 +404,22 @@
     </div>
   </section>
 
-  <!-- SIDE PROJECTS -->
-  <section id="projects" class="section">
-    <div class="container">
-      <h2 class="section-title reveal" style="margin-bottom:2rem;">Side Projects</h2>
-
-      <div class="projects-grid">
-        <div class="project-card reveal">
-          <div class="project-meta">
-            <span class="tag tag-blue">GenAI Engineering</span>
-            <span class="project-status">Live</span>
-          </div>
-          <p class="project-title">Aether Wealth: AI-Powered Investment Intelligence Platform</p>
-          <p class="project-desc">Full-stack platform (Next.js/TypeScript, PostgreSQL) that combines market data, institutional filings, and social sentiment from external APIs into a Claude-powered reasoning layer, with a cost-aware caching layer and per-user context.</p>
-          <a class="project-link" href="https://aether-wealth.vercel.app/" target="_blank">Live Demo ↗</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- EXPERIENCE -->
-  <section id="experience" class="section section-alt">
+  <section id="experience" class="section">
     <div class="container">
       <div class="section-header">
         <h2 class="section-title reveal">Experience &amp; Education</h2>
         <a class="cv-cta cv-cta-inline" href="https://drive.google.com/file/d/1RNbBvpKWK87Gv5shCLjQRMqjhh9fxQZf/view?usp=sharing" target="_blank" rel="noopener">Full CV (PDF) ↗</a>
       </div>
 
-      <div class="cv-grid">
-        <div class="cv-block cv-block-wide reveal">
-          <h3 class="cv-heading">Experience</h3>
+      <div class="pub-tabs cv-tabs" role="tablist">
+        <button class="pub-tab cv-tab active" role="tab" data-cv="exp">Experience</button>
+        <button class="pub-tab cv-tab" role="tab" data-cv="edu">Education</button>
+        <button class="pub-tab cv-tab" role="tab" data-cv="skills">Skills</button>
+        <button class="pub-tab cv-tab" role="tab" data-cv="service">Service &amp; Volunteering</button>
+      </div>
+
+      <div class="cv-block cv-panel active" data-cv="exp" role="tabpanel">
           <ul class="cv-list">
             <li>
               <strong>Research Associate, Embodied AI</strong>
@@ -434,10 +467,9 @@
               <span class="cv-note">Industrial sensor analytics, reliability and fault diagnosis, production-line simulation.</span>
             </li>
           </ul>
-        </div>
+      </div>
 
-        <div class="cv-block reveal">
-          <h3 class="cv-heading">Education</h3>
+      <div class="cv-block cv-panel" data-cv="edu" role="tabpanel">
           <ul class="cv-list">
             <li>
               <strong>MS Artificial Intelligence (in progress)</strong>
@@ -452,10 +484,20 @@
               <span class="cv-where"><span class="cv-org">Rajasthan Technical University</span> &nbsp;·&nbsp; 2008–2012</span>
             </li>
           </ul>
-        </div>
+      </div>
 
-        <div class="cv-block reveal">
-          <h3 class="cv-heading">Other</h3>
+      <div class="cv-block cv-panel" data-cv="skills" role="tabpanel">
+          <ul class="skills-list">
+            <li><span class="skills-cat">Embodied AI</span><span class="skills-val">Reinforcement learning (SAC, inverse RL), world models, MuJoCo simulation, contact-rich control, motion capture</span></li>
+            <li><span class="skills-cat">Interpretability &amp; Safety</span><span class="skills-val">Linear probing, activation patching, refusal-direction analysis, sparse autoencoders, conformal prediction, evaluation of attribution methods</span></li>
+            <li><span class="skills-cat">Representation &amp; LLMs</span><span class="skills-val">Vector-symbolic architectures, transformers, LoRA/QLoRA, RLHF, DPO, quantization, vLLM</span></li>
+            <li><span class="skills-cat">Neurotechnology</span><span class="skills-val">EEG brain-machine interfaces, network connectivity analysis, wearable motion sensing</span></li>
+            <li><span class="skills-cat">AI in Healthcare</span><span class="skills-val">EHR modelling, multi-cohort external validation, regulated deployment</span></li>
+            <li><span class="skills-cat">Engineering</span><span class="skills-val">Python, PyTorch, HPC clusters, Linux, SQL, Azure ML</span></li>
+          </ul>
+      </div>
+
+      <div class="cv-block cv-panel" data-cv="service" role="tabpanel">
           <ul class="cv-list">
             <li>
               <strong>Volunteer research collaborator</strong>
@@ -466,19 +508,6 @@
               <span class="cv-where"><span class="cv-org">IEEE Transactions on Industrial Informatics</span></span>
             </li>
           </ul>
-        </div>
-
-        <div class="cv-block cv-block-wide reveal">
-          <h3 class="cv-heading">Technical Skills</h3>
-          <ul class="skills-list">
-            <li><span class="skills-cat">Embodied AI</span><span class="skills-val">Reinforcement learning (SAC, inverse RL), world models, MuJoCo simulation, contact-rich control, motion capture</span></li>
-            <li><span class="skills-cat">Interpretability &amp; Safety</span><span class="skills-val">Linear probing, activation patching, refusal-direction analysis, sparse autoencoders, conformal prediction, evaluation of attribution methods</span></li>
-            <li><span class="skills-cat">Representation &amp; LLMs</span><span class="skills-val">Vector-symbolic architectures, transformers, LoRA/QLoRA, RLHF, DPO, quantization, vLLM</span></li>
-            <li><span class="skills-cat">Neurotechnology</span><span class="skills-val">EEG brain-machine interfaces, network connectivity analysis, wearable motion sensing</span></li>
-            <li><span class="skills-cat">AI in Healthcare</span><span class="skills-val">EHR modelling, multi-cohort external validation, regulated deployment</span></li>
-            <li><span class="skills-cat">Engineering</span><span class="skills-val">Python, PyTorch, HPC clusters, Linux, SQL, Azure ML</span></li>
-          </ul>
-        </div>
       </div>
 
       <div class="cv-download">
@@ -488,7 +517,7 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section">
+  <section id="contact" class="section section-alt">
     <div class="container contact-section">
       <h2 class="section-title reveal">Contact</h2>
       <p class="contact-intro">
@@ -538,6 +567,16 @@
       tab.addEventListener('click', () => {
         expTabs.forEach(t => t.classList.toggle('active', t === tab));
         expPanels.forEach(p => p.classList.toggle('active', p.dataset.exp === tab.dataset.exp));
+      });
+    });
+
+    // Experience & Education tabs
+    const cvTabs = document.querySelectorAll('#experience .cv-tab');
+    const cvPanels = document.querySelectorAll('#experience .cv-panel');
+    cvTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        cvTabs.forEach(t => t.classList.toggle('active', t === tab));
+        cvPanels.forEach(p => p.classList.toggle('active', p.dataset.cv === tab.dataset.cv));
       });
     });
 
