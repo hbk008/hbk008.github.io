@@ -412,14 +412,11 @@
         <a class="cv-cta cv-cta-inline" href="https://drive.google.com/file/d/1RNbBvpKWK87Gv5shCLjQRMqjhh9fxQZf/view?usp=sharing" target="_blank" rel="noopener">Full CV (PDF) ↗</a>
       </div>
 
-      <div class="pub-tabs cv-tabs" role="tablist">
-        <button class="pub-tab cv-tab active" role="tab" data-cv="exp">Experience</button>
-        <button class="pub-tab cv-tab" role="tab" data-cv="edu">Education</button>
-        <button class="pub-tab cv-tab" role="tab" data-cv="skills">Skills</button>
-        <button class="pub-tab cv-tab" role="tab" data-cv="service">Service &amp; Volunteering</button>
-      </div>
+      <div class="cv-split">
 
-      <div class="cv-block cv-panel active" data-cv="exp" role="tabpanel">
+        <div class="cv-side">
+          <h3 class="pub-group-label label-teal">Experience</h3>
+          <div class="cv-block cv-side-scroll">
           <ul class="cv-list">
             <li>
               <strong>Research Associate, Embodied AI</strong>
@@ -467,9 +464,17 @@
               <span class="cv-note">Industrial sensor analytics, reliability and fault diagnosis, production-line simulation.</span>
             </li>
           </ul>
-      </div>
+          </div>
+        </div>
 
-      <div class="cv-block cv-panel" data-cv="edu" role="tabpanel">
+        <div class="cv-main">
+          <div class="pub-tabs cv-tabs" role="tablist">
+            <button class="pub-tab cv-tab active" role="tab" data-cv="edu">Education</button>
+            <button class="pub-tab cv-tab" role="tab" data-cv="skills">Skills</button>
+            <button class="pub-tab cv-tab" role="tab" data-cv="service">Service &amp; Volunteering</button>
+          </div>
+
+          <div class="cv-block cv-panel active" data-cv="edu" role="tabpanel">
           <ul class="cv-list">
             <li>
               <strong>MS Artificial Intelligence (in progress)</strong>
@@ -484,9 +489,9 @@
               <span class="cv-where"><span class="cv-org">Rajasthan Technical University</span> &nbsp;·&nbsp; 2008–2012</span>
             </li>
           </ul>
-      </div>
+          </div>
 
-      <div class="cv-block cv-panel" data-cv="skills" role="tabpanel">
+          <div class="cv-block cv-panel" data-cv="skills" role="tabpanel">
           <ul class="skills-list">
             <li><span class="skills-cat">Embodied AI</span><span class="skills-val">Reinforcement learning (SAC, inverse RL), world models, MuJoCo simulation, contact-rich control, motion capture</span></li>
             <li><span class="skills-cat">Interpretability &amp; Safety</span><span class="skills-val">Linear probing, activation patching, refusal-direction analysis, sparse autoencoders, conformal prediction, evaluation of attribution methods</span></li>
@@ -495,9 +500,9 @@
             <li><span class="skills-cat">AI in Healthcare</span><span class="skills-val">EHR modelling, multi-cohort external validation, regulated deployment</span></li>
             <li><span class="skills-cat">Engineering</span><span class="skills-val">Python, PyTorch, HPC clusters, Linux, SQL, Azure ML</span></li>
           </ul>
-      </div>
+          </div>
 
-      <div class="cv-block cv-panel" data-cv="service" role="tabpanel">
+          <div class="cv-block cv-panel" data-cv="service" role="tabpanel">
           <ul class="cv-list">
             <li>
               <strong>Volunteer research collaborator</strong>
@@ -508,6 +513,9 @@
               <span class="cv-where"><span class="cv-org">IEEE Transactions on Industrial Informatics</span></span>
             </li>
           </ul>
+          </div>
+        </div>
+
       </div>
 
       <div class="cv-download">

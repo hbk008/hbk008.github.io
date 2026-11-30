@@ -1035,3 +1035,28 @@ img { max-width: 100%; display: block; }
 .cv-panel.active { display: block; animation: expFade 0.25s ease; }
 .cv-panel .cv-list { gap: 1.25rem; }
 .cv-panel .cv-org { font-size: 0.92rem; }
+
+/* ═══ EXPERIENCE SPLIT VIEW ═══ */
+#experience .container { max-width: 1240px; }
+.cv-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+.cv-side .pub-group-label { margin-bottom: 0.9rem; }
+.cv-side-scroll {
+  max-height: 72vh;
+  overflow-y: auto;
+  border-left: 3px solid var(--teal);
+}
+.cv-main { position: sticky; top: 76px; }
+.cv-main .cv-tabs { margin-bottom: 0.9rem; }
+.cv-main .cv-panel { max-height: calc(72vh - 3.5rem); overflow-y: auto; }
+.skills-list li { grid-template-columns: 170px 1fr; }
+@media (max-width: 960px) {
+  .cv-split { grid-template-columns: 1fr; }
+  .cv-side-scroll, .cv-main .cv-panel { max-height: none; }
+  .cv-main { position: static; }
+}
