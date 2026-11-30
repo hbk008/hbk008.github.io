@@ -1124,3 +1124,23 @@ img { max-width: 100%; display: block; }
   .cv-stack-box, .cv-side-scroll { overflow: visible; max-height: none; }
   .cv-stack-box .skills-list li { grid-template-columns: 1fr; gap: 0.1rem; }
 }
+
+/* ═══ TABS: bolder, darker, more spacious (all tab rows sitewide) ═══ */
+.pub-tabs, .exp-tabs { gap: 0.7rem; }
+.pub-tab {
+  font-size: 0.9rem; font-weight: 700;
+  padding: 0.6rem 1.25rem;
+  color: var(--text);
+  border: 1.5px solid #c3ccdb;
+  background: var(--surface);
+  letter-spacing: 0.005em;
+}
+.pub-tab:hover { color: var(--teal); border-color: var(--teal); background: var(--teal-light); }
+.pub-tab.active {
+  color: #fff; background: var(--teal); border-color: var(--teal);
+  box-shadow: 0 2px 6px rgba(13,148,136,0.25);
+}
+@media (max-width: 580px) {
+  .pub-tab { font-size: 0.84rem; padding: 0.5rem 1rem; }
+  .pub-tabs, .exp-tabs { gap: 0.5rem; }
+}
