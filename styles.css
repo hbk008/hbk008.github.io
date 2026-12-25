@@ -1265,3 +1265,17 @@ a.nav-logo:hover { color: var(--teal); }
   font-style: italic;
 }
 @media (max-width: 760px) { .toward-grid { grid-template-columns: 1fr; } }
+
+/* ═══ RESEARCH INTERESTS: 3-column grid, new badge ═══ */
+.toward-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.toward-green { border-top-color: var(--green); }
+.toward-slate { border-top-color: #64748b; }
+.new-badge {
+  display: inline-block; vertical-align: middle; margin-left: 0.35rem;
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: #b45309; background: #fef3c7; border: 1px solid #fcd34d;
+  border-radius: 4px; padding: 0.05rem 0.4rem;
+}
+.hero-theme { font-size: clamp(1.7rem, 2.8vw, 2.3rem); }
+@media (max-width: 1100px) { .toward-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .toward-grid-3 { grid-template-columns: 1fr; } }
