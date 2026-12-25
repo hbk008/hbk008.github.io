@@ -1309,3 +1309,25 @@ a.nav-logo:hover { color: var(--teal); }
   letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted) !important;
 }
 @media (max-width: 760px) { .tracks { grid-template-columns: 1fr; } }
+
+/* ═══ RESEARCH INTERESTS AS BULLETS (top of About) ═══ */
+.interests {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1rem 1.3rem 1.1rem; margin-bottom: 1rem; box-shadow: var(--shadow-sm);
+}
+.interests-label {
+  font-family: var(--font-display); font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.6rem;
+}
+.interests-list {
+  list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem 1.75rem;
+}
+.interests-list li {
+  font-size: 0.9rem; color: #374560; line-height: 1.6; padding-left: 1rem; position: relative;
+}
+.interests-list li::before {
+  content: ''; position: absolute; left: 0; top: 0.62em;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--teal);
+}
+.interests-list strong { color: var(--text); }
+@media (max-width: 760px) { .interests-list { grid-template-columns: 1fr; } }
