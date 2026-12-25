@@ -1331,3 +1331,14 @@ a.nav-logo:hover { color: var(--teal); }
 }
 .interests-list strong { color: var(--text); }
 @media (max-width: 760px) { .interests-list { grid-template-columns: 1fr; } }
+
+/* ═══ TRACK INTEREST BULLETS ═══ */
+.track-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.8rem; }
+.track-list li {
+  font-size: 0.82rem; font-weight: 600; color: var(--text);
+  background: var(--bg); border: 1px solid var(--border); border-radius: 20px;
+  padding: 0.25rem 0.75rem;
+}
+.track-safety .track-list li { border-color: #f5d0a0; background: var(--orange-light); }
+.track-embodied .track-list li { border-color: #a7e3dc; background: var(--teal-light); }
+.track-list .new-badge { margin-left: 0.25rem; }
