@@ -73,37 +73,44 @@
             </li>
           </ul>
           <p class="sidebar-nationality"><strong>Nationality/Citizenship: Canada</strong></p>
+          <div class="side-roles">
+            <p class="side-roles-label">Open to</p>
+            <p><strong>Build:</strong> AI safety research and engineering, research fellowships</p>
+            <p><strong>Evaluate:</strong> technology assessment for deep-tech VC and consulting</p>
+            <p><strong>Ship:</strong> product strategy</p>
+          </div>
         </div>
       </div>
 
       <div class="hero-text">
-        <p class="hero-theme">Understanding what AI models know, and checking what they do.</p>
+        <p class="hero-theme">Building AI that acts in the world, and making it safe.</p>
         <p class="hero-bio hero-lead">
-          I'm an engineer and <strong>AI safety researcher</strong> based in <strong>Singapore</strong>,
-          with a background in <strong>motor neuroscience, cognitive science, and AI</strong>. I work on
-          <strong>interpretability, alignment, and control</strong>: reading what a model represents
-          internally, and turning that into checks that catch unsafe behavior before it happens. My
-          sharpest test case is AI that acts in the <strong>physical world</strong>, where a model that
-          "knows" an instruction is dangerous may still carry it out.
-        </p>
-        <p class="hero-bio">
-          As a <strong>TARA AI Safety Fellow</strong>, I completed the full ARENA curriculum and worked on
-          a mechanistic study of how robot foundation models handle hazardous instructions, aimed at a
-          calibrated runtime monitor. This spring I'm taking <strong>Automated Logical Reasoning at UT Austin</strong>
-          and applying it in <strong>Stress-Tested Shields</strong>, a project on runtime enforcement for AI
-          agents that move money: financial mandates and risk limits become constraints a solver checks before
-          the agent acts. I'm also developing a newer interest in the <strong>economics of AI</strong>:
-          modeling AI's effect on the economy as a constrained, stochastic multi-agent system, and designing
-          interventions that keep markets healthy. At <strong>SUTD</strong>, I train reinforcement learning
-          agents for musculoskeletal control. Before that, I spent more than a decade taking AI from research
-          to real use in manufacturing, brain-machine interfaces, wearables, and healthcare, and shipped my
-          own AI product in finance.
+          I'm an engineer and AI researcher in <strong>Singapore</strong>, with a background in
+          <strong>motor neuroscience, cognitive science, and AI</strong>. I work on two tracks in parallel.
         </p>
 
-        <p class="hero-bio hero-open">
-          I'm open to roles where I can <strong>build</strong> (AI safety research and engineering,
-          research fellowships), <strong>evaluate</strong> (technology assessment for deep-tech venture
-          capital and consulting), and <strong>ship</strong> (product strategy).
+        <div class="tracks">
+          <div class="track track-safety">
+            <p class="track-label">AI Safety</p>
+            <p class="track-text">
+              <strong>Interpretability, alignment, and control.</strong> As a TARA AI Safety Fellow, I
+              completed ARENA and studied how robot foundation models handle hazardous instructions, toward
+              a runtime monitor that stops unsafe actions.
+            </p>
+          </div>
+          <div class="track track-embodied">
+            <p class="track-label">Embodied AI</p>
+            <p class="track-text">
+              <strong>Robots that learn through touch and contact.</strong> At SUTD, I train reinforcement
+              learning agents to control a simulated musculoskeletal arm, learning models of body and
+              environment dynamics.
+            </p>
+          </div>
+        </div>
+
+        <p class="hero-bio hero-before">
+          Before this, I spent more than a decade taking AI from research to real use in manufacturing,
+          brain-machine interfaces, wearables, and healthcare.
         </p>
 
         <p class="hero-section-label">What I've done</p>
@@ -121,12 +128,10 @@
           <div class="exp-body">
             <p class="exp-text">
               My AI safety work spans <strong>interpretability</strong>, <strong>alignment</strong>,
-              <strong>AI control</strong>, and <strong>physical AI safety</strong>, built on the full ARENA
-              curriculum. My main project is about robots: when a vision-language model is trained to output robot actions, it often loses the
-              ability to refuse hazardous instructions. I use <strong>mechanistic interpretability</strong>
-              to ask whether its knowledge of danger is erased, silenced, or rewired, and whether that
-              signal can become a <strong>calibrated runtime monitor</strong> that stops the robot before
-              it acts.
+              <strong>AI control</strong>, and <strong>physical AI safety</strong>. My main project: robot
+              foundation models often stop refusing hazardous instructions after action training. I use
+              <strong>mechanistic interpretability</strong> to ask whether their knowledge of danger is erased,
+              silenced, or rewired, and whether it can drive a <strong>runtime monitor</strong>.
             </p>
             <div class="exp-side">
               <p class="exp-side-label">Key work</p>
@@ -134,7 +139,7 @@
               <li><strong>Physical AI safety:</strong> working paper <em>Knowing but Not Stopping</em>, probing and refusal-direction analysis of robot foundation models (π0.5, MolmoAct2), targeting 2027 workshops (<a href="publications.html">see Publications</a>)</li>
               <li><strong>Alignment and control:</strong> projects on aligning model behavior and on control protocols that keep AI systems safe even if they are misaligned</li>
               <li><strong>ARENA, completed in full:</strong> transformers from scratch, mechanistic interpretability, RL and RLHF, LLM evaluations</li>
-              <li><strong>Formal methods:</strong> Automated Logical Reasoning at UT Austin; project <em>Stress-Tested Shields</em>, solver-based runtime enforcement for LLM agents that move money (<a href="publications.html">see Publications</a>)</li>
+              <li><strong>Formal methods:</strong> Automated Logical Reasoning at UT Austin</li>
               </ul>
             </div>
           </div>
@@ -246,27 +251,27 @@
         <div class="toward-grid toward-grid-3">
           <div class="toward-card toward-orange">
             <p class="toward-title">Interpretability and alignment</p>
-            <p class="toward-text">What do models represent internally, and does safety-relevant knowledge survive fine-tuning? I use probing, activation patching, and refusal directions to ask whether that knowledge is erased, silenced, or rewired, and whether it can be read out reliably.</p>
+            <p class="toward-text">What models represent internally, and whether safety knowledge survives fine-tuning.</p>
           </div>
           <div class="toward-card toward-teal">
-            <p class="toward-title">Embodied AI safety and control</p>
-            <p class="toward-text">Robots and agents that take real actions need limits on what they may do, monitors that read the model's internal state rather than only its outputs, and a way to stop them in time, even if the model itself is not fully aligned.</p>
+            <p class="toward-title">Embodied AI and robot learning</p>
+            <p class="toward-text">Contact-rich skills learned from experience, with world models that hold up on real hardware.</p>
           </div>
           <div class="toward-card toward-blue">
-            <p class="toward-title">Formal methods for AI safety <span class="new-badge">New</span></p>
-            <p class="toward-text">Interpretability gives signals; formal methods give guarantees. In <em>Stress-Tested Shields</em>, I compile financial mandates, including expected-shortfall risk limits, into SMT constraints checked across market stress scenarios. Before an agent pays or trades, the action is allowed, minimally repaired, or blocked, with a probabilistic bound on future breaches.</p>
+            <p class="toward-title">Safety and control for agents</p>
+            <p class="toward-text">Limits, monitors that read internal state, and a way to stop robots and agents in time.</p>
           </div>
           <div class="toward-card toward-purple">
             <p class="toward-title">Economics of AI <span class="new-badge">New</span></p>
-            <p class="toward-text">I model AI's effect on the economy as a constrained, stochastic multi-agent reinforcement learning problem, and design interventions that push markets back toward a healthy equilibrium, for example by preventing monopoly. I'm also interested in AI for finance, where I've built and shipped my own product.</p>
+            <p class="toward-text">AI's effect on the economy as a constrained, stochastic multi-agent RL problem, and interventions that keep markets healthy, for example by preventing monopoly.</p>
           </div>
           <div class="toward-card toward-green">
-            <p class="toward-title">Brains, bodies, and learning systems</p>
-            <p class="toward-text">Years in motor neuroscience and brain-machine interfaces taught me how biological systems learn, adapt, and fail. I use that lens to think about how artificial agents represent their bodies and the world.</p>
+            <p class="toward-title">Formal methods for AI safety <span class="new-badge">New</span></p>
+            <p class="toward-text">Turning signals about model behavior into guarantees a checker can verify.</p>
           </div>
           <div class="toward-card toward-slate">
-            <p class="toward-title">AI in the physical world</p>
-            <p class="toward-text">Robots that learn through touch and contact, models that run on the device itself within tight power and latency budgets, and wearables that read the body. This is where safety claims meet physics.</p>
+            <p class="toward-title">Brains, bodies, and AI</p>
+            <p class="toward-text">Lessons from motor neuroscience and brain-machine interfaces for how agents represent their bodies and the world.</p>
           </div>
         </div>
       </div>
