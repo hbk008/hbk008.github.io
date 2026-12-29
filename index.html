@@ -123,11 +123,11 @@
         </div>
 
         <p class="hero-bio hero-before">
-          I'm also exploring the <strong>economics of AI</strong> <span class="new-badge">New</span>: modeling AI's
-          effect on markets as multi-agent RL, and interventions that keep them healthy.
+          I'm also exploring the <strong>economics of AI</strong> <span class="new-badge">New</span>: modeling AI's effects on markets as a multi-agent reinforcement learning problem and studying
+          interventions that keep those markets competitive.
         </p>
 
-        <p class="hero-section-label">What I've done</p>
+        <p class="hero-section-label">Selected work</p>
         <div class="exp-tabs" role="tablist">
           <button class="pub-tab exp-tab active" role="tab" data-exp="safety">AI Safety</button>
           <button class="pub-tab exp-tab" role="tab" data-exp="embodied">Embodied AI</button>
@@ -141,16 +141,12 @@
           <p class="exp-meta"><span class="exp-org">TARA AI Safety Fellowship</span> <span class="exp-when">Singapore · Sep–Dec 2026</span></p>
           <div class="exp-body">
             <p class="exp-text">
-              Robot foundation models often stop refusing hazardous instructions after action training. In
-              my TARA project, I used <strong>mechanistic interpretability</strong> to ask whether their
-              knowledge of danger is erased, silenced, or rewired, and tested which <strong>monitors</strong>
-              can stop the robot before it moves.
+              Vision-language-action models often stop refusing hazardous instructions after they are fine-tuned to act. In my TARA project, I used mechanistic interpretability to test whether such a model still represents the hazard internally, and whether that representation can drive a monitor that halts the robot before it acts.
             </p>
             <div class="exp-side">
-              <p class="exp-side-label">Key work</p>
               <ul class="exp-points">
-              <li><strong>Physical AI safety:</strong> <em>Knowing but Not Refusing</em>, a pre-registered study of refusal directions and hazard monitors in MolmoAct2 (<a href="https://github.com/hbk008/knowing-not-refusing" target="_blank" rel="noopener">GitHub ↗</a> · <a href="publications.html">Publications</a>)</li>
-              <li><strong>ARENA, completed in full:</strong> transformers from scratch, mechanistic interpretability, RL and RLHF, LLM evaluations</li>
+              <li><em>Knowing but Not Refusing</em>: a pre-registered study across the MolmoAct2 training checkpoints (<a href="https://github.com/hbk008/knowing-not-refusing" target="_blank" rel="noopener">GitHub ↗</a> · <a href="publications.html">Publications</a>)</li>
+              <li>Completed the full ARENA curriculum, covering transformers, mechanistic interpretability, RL and RLHF, and LLM evaluations</li>
               </ul>
             </div>
           </div>
@@ -160,18 +156,14 @@
           <p class="exp-meta"><span class="exp-org">Singapore University of Technology and Design (SUTD)</span> <span class="exp-when">Research Associate · 2026–now</span></p>
           <div class="exp-body">
             <p class="exp-text">
-              I train <strong>reinforcement learning agents</strong> (Soft Actor-Critic) to control a
-              <strong>simulated musculoskeletal arm in MuJoCo</strong> on contact-rich tasks, driven by
-              <strong>intrinsic rewards</strong> and <strong>learned forward models</strong> of body and
-              environment dynamics.
+              I am developing a MuJoCo simulation of a human musculoskeletal arm and training Soft Actor-Critic agents to control it. The agents learn forward models of their own body and of the environment, and they are driven by intrinsic rewards rather than hand-designed task objectives.
             </p>
             <div class="exp-side">
-              <p class="exp-side-label">Key work</p>
               <ul class="exp-points">
-              <li>Learning from proprioceptive and tactile signals under partial observability</li>
-              <li>Low-dimensional muscle-synergy action space</li>
-              <li>Earlier phase: Bayesian inverse RL from human motion capture for real-time task adaptation</li>
-              <li>Working paper in progress (<a href="publications.html">see Publications</a>)</li>
+              <li>Actions in a low-dimensional muscle-synergy space</li>
+              <li>Learning from proprioceptive and tactile feedback under partial observability</li>
+              <li>Earlier work: Bayesian inverse reinforcement learning from human motion-capture data for real-time task adaptation</li>
+              <li>Working paper in preparation (<a href="publications.html">Publications</a>)</li>
               </ul>
             </div>
           </div>
@@ -181,17 +173,16 @@
           <p class="exp-meta"><span class="exp-org">Holland Bloorview · Waypoint · University of Waterloo · DARPA XAI (Rutgers)</span> <span class="exp-when">2020–2025</span></p>
           <div class="exp-body">
             <p class="exp-text">
-              I have built clinical AI end to end: from <strong>trustworthy, validated research models</strong>
-              to <strong>production deployment and hospital-wide AI strategy</strong>, working with clinical
-              leadership, non-profits, contract research organizations, and startups.
+              From 2020 to 2025, I worked on clinical machine learning in Canadian hospitals and university laboratories, covering model development, external validation, and deployment in hospital information systems.
             </p>
             <div class="exp-side">
-              <p class="exp-side-label">Key work</p>
               <ul class="exp-points">
-              <li><strong>Trustworthy AI:</strong> saliency evaluation metrics under DARPA XAI, first author (<a href="https://doi.org/10.1002/ail2.77" target="_blank" rel="noopener">Applied AI Letters 2022 ↗</a>); vector-symbolic encoding of medical ontologies (<a href="https://openreview.net/forum?id=LN4zA2D8vd" target="_blank" rel="noopener">ACM KDD workshop 2024 ↗</a>)</li>
-              <li><strong>Precision health:</strong> medication prediction for neurodivergent children, AUROC 0.75 to 0.87, externally validated (<a href="https://www.nature.com/articles/s41398-026-04541-1" target="_blank" rel="noopener">Translational Psychiatry 2026 ↗</a>)</li>
-              <li><strong>Deployment and strategy:</strong> led AI strategy and governance for hospital-wide adoption; shipped models on Azure ML integrated with the EHR</li>
-              <li><strong>Partnerships:</strong> multi-site POND Network data with hospital and non-profit partners; generative models on health records with a Toronto health-tech startup</li>
+              <li>Prediction of psychotropic prescribing in neurodivergent children (AUROC 0.75–0.87), externally validated on independent cohorts (<a href="https://www.nature.com/articles/s41398-026-04541-1" target="_blank" rel="noopener">Translational Psychiatry 2026 ↗</a>)</li>
+              <li>At Waypoint, led AI strategy and governance and deployed models on Azure ML, integrated with the electronic health record</li>
+              <li>Built the data infrastructure for multi-site studies in the POND Network</li>
+              <li>Encoded the SNOMED-CT ontology into transformer embeddings using holographic reduced representations (<a href="https://openreview.net/forum?id=LN4zA2D8vd" target="_blank" rel="noopener">ACM KDD workshop 2024 ↗</a>)</li>
+              <li>Led a generative-modeling project on FHIR health records with a Toronto health-tech startup</li>
+              <li>Proposed perceptual and semantic metrics for evaluating saliency explanations in the DARPA XAI program (first author, <a href="https://doi.org/10.1002/ail2.77" target="_blank" rel="noopener">Applied AI Letters 2022 ↗</a>)</li>
               </ul>
             </div>
           </div>
@@ -201,17 +192,14 @@
           <p class="exp-meta"><span class="exp-org">Rutgers University · Mila, Quebec AI Institute</span> <span class="exp-when">2018–2021</span></p>
           <div class="exp-body">
             <p class="exp-text">
-              I started in a <strong>sensorimotor neuroscience lab</strong> at Rutgers, building <strong>EEG brain-machine
-              interfaces</strong> and turning <strong>wearable motion sensors into digital biomarkers</strong>,
-              in a commercialization partnership with an NJ-based tech startup.
+              My first research position was in a motor-control laboratory at Rutgers University. There I built EEG brain-machine interfaces and developed digital biomarkers from wearable motion sensors, in collaboration with a New Jersey startup that was commercializing the sensors.
             </p>
             <div class="exp-side">
-              <p class="exp-side-label">Key work</p>
               <ul class="exp-points">
-              <li>EEG brain-machine interface study of learning without proprioception, first author (<a href="https://doi.org/10.1145/3401956.3404232" target="_blank" rel="noopener">ACM MOCO 2020 ↗</a>)</li>
-              <li>Wearable-sensor biomarkers of social coordination in autism assessments, first author (<a href="https://doi.org/10.3390/jpm10040159" target="_blank" rel="noopener">J. Personalized Medicine 2020 ↗</a>)</li>
-              <li>Wearable physiological arousal signals in a pediatric anxiety study (<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5270022" target="_blank" rel="noopener">SSRN 2025 ↗</a>)</li>
-              <li>Computational models of large-scale brain dynamics with Neural ODEs at Mila</li>
+              <li>EEG brain-machine interface study of motor learning with and without proprioceptive feedback (first author, <a href="https://doi.org/10.1145/3401956.3404232" target="_blank" rel="noopener">ACM MOCO 2020 ↗</a>)</li>
+              <li>Wearable-sensor biomarkers of social coordination during autism assessments (first author, <a href="https://doi.org/10.3390/jpm10040159" target="_blank" rel="noopener">J. Personalized Medicine 2020 ↗</a>)</li>
+              <li>Analysis of wearable physiological-arousal signals in a pediatric anxiety study (<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5270022" target="_blank" rel="noopener">SSRN 2025 ↗</a>)</li>
+              <li>Neural ODE models of large-scale EEG dynamics at Mila</li>
               </ul>
             </div>
           </div>
@@ -221,17 +209,14 @@
           <p class="exp-meta"><span class="exp-org">Aether Wealth</span> <span class="exp-when">Independent product · live</span></p>
           <div class="exp-body">
             <p class="exp-text">
-              I designed and shipped <strong>Aether Wealth</strong>, an <strong>AI-powered investment
-              intelligence platform</strong>, taking it from product idea to a full-stack system live
-              in production.
+              I designed and built Aether Wealth, an investment research assistant. It combines market data, institutional filings, and social sentiment, and uses Claude to answer questions about a user's portfolio.
             </p>
             <div class="exp-side">
-              <p class="exp-side-label">Key work</p>
               <ul class="exp-points">
-              <li>Combines market data, institutional filings, and social sentiment into a Claude-powered reasoning layer</li>
-              <li>Portfolio-aware assistant with explainable, auditable insights</li>
-              <li>Cost-aware caching and per-user context; Next.js, TypeScript, PostgreSQL</li>
-              <li><a href="https://aether-wealth.vercel.app/" target="_blank" rel="noopener">Live product ↗</a> · <a href="products.html">More on Product &amp; Ventures</a></li>
+              <li>Each answer is linked to the data that supports it</li>
+              <li>Caching and per-user state to control model costs</li>
+              <li>Next.js, TypeScript, and PostgreSQL</li>
+              <li><a href="https://aether-wealth.vercel.app/" target="_blank" rel="noopener">Live product ↗</a> · <a href="products.html">Product &amp; Ventures</a></li>
               </ul>
             </div>
           </div>
@@ -241,17 +226,12 @@
           <p class="exp-meta"><span class="exp-org">UltraTech Cement, Aditya Birla Group · Rutgers University</span> <span class="exp-when">2012–2018</span></p>
           <div class="exp-body">
             <p class="exp-text">
-              My path to AI began on the factory floor. As a project engineer in an
-              <strong>Industry 4.0</strong> cement plant, I used <strong>industrial sensor data</strong> to
-              monitor processes and diagnose faults. My master's in industrial and systems engineering then
-              took me to <strong>deep learning for semiconductor manufacturing</strong>.
+              Before moving into AI, I was a project engineer at a cement plant, where I used sensor data for process monitoring and fault diagnosis. My master's thesis at Rutgers applied deep learning to virtual metrology in semiconductor manufacturing.
             </p>
             <div class="exp-side">
-              <p class="exp-side-label">Key work</p>
               <ul class="exp-points">
-              <li><strong>Industry 4.0:</strong> IoT sensor analytics, process monitoring, and statistical reliability and fault diagnosis</li>
-              <li><strong>Operations:</strong> production-line simulation and supply chain analytics, coordinating contract firms, suppliers, engineering teams, and DuPont safety teams</li>
-              <li><strong>Semiconductors:</strong> MS thesis on deep learning for virtual metrology, predicting process-critical measurements from sensor data</li>
+              <li>Sensor analytics, statistical reliability analysis, and fault diagnosis</li>
+              <li>Production-line simulation and supply-chain analytics, coordinating with contractors, suppliers, and DuPont safety teams</li>
               <li>Reviewer for <em>IEEE Transactions on Industrial Informatics</em></li>
               </ul>
             </div>
@@ -268,7 +248,7 @@
     <div class="container contact-section">
       <h2 class="section-title reveal">Contact</h2>
       <p class="contact-intro">
-        I'm open to roles in AI safety, AI, and robotics where I can build, evaluate, and ship technology.
+        I am open to research and engineering roles in AI safety and robotics, as well as technical evaluation and product work.
       </p>
 
       <div class="roles-grid">
