@@ -1348,3 +1348,12 @@ a.nav-logo:hover { color: var(--teal); }
 .cv-stack-edu { max-height: 44%; }
 .cv-stack-service { max-height: 24%; }
 .cv-note a { color: var(--teal); font-weight: 600; font-style: normal; }
+
+/* ═══ INLINE LINKS: dark blue, underlined, with arrow ═══ */
+.track-text a, .cv-note a {
+  color: #1d4ed8; font-weight: 700;
+  text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.track-text a:hover, .cv-note a:hover { color: #1e3a8a; text-decoration-thickness: 2px; }
+@media (max-width: 580px) { .track-text a, .cv-note a { white-space: normal; } }
