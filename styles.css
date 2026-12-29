@@ -1347,3 +1347,4 @@ a.nav-logo:hover { color: var(--teal); }
 .track-text a:hover { color: var(--blue); }
 .cv-stack-edu { max-height: 44%; }
 .cv-stack-service { max-height: 24%; }
+.cv-note a { color: var(--teal); font-weight: 600; font-style: normal; }
